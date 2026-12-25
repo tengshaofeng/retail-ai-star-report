@@ -1,0 +1,4948 @@
+{
+  "captured_at": "2026-12-25T16:43:39.225040+00:00",
+  "query_count": 10,
+  "repository_count": 315,
+  "repositories": {
+    "AJ-comp/Mythosia.AI": {
+      "full_name": "AJ-comp/Mythosia.AI",
+      "url": "https://github.com/AJ-comp/Mythosia.AI",
+      "description": "Unified .NET AI library with multi-provider support (OpenAI, Anthropic, Google, DeepSeek, Perplexity) and RAG extensions",
+      "stars": 20,
+      "language": "C#",
+      "topics": [
+        "ai",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "dotnet",
+        "gemini",
+        "google",
+        "grok",
+        "llm",
+        "multi-provider",
+        "openai",
+        "rag",
+        "reranker",
+        "vectordb",
+        "xai"
+      ]
+    },
+    "AbdullayevTemurmalik/Temurmalik": {
+      "full_name": "AbdullayevTemurmalik/Temurmalik",
+      "url": "https://github.com/AbdullayevTemurmalik/Temurmalik",
+      "description": "",
+      "stars": 8,
+      "language": "TypeScript",
+      "topics": []
+    },
+    "Advantech-Containers/Advantech-YOLO-Vision-Applications": {
+      "full_name": "Advantech-Containers/Advantech-YOLO-Vision-Applications",
+      "url": "https://github.com/Advantech-Containers/Advantech-YOLO-Vision-Applications",
+      "description": "A toolkit for deploying optimized YOLOv8 vision applications container on Advantech edge AI devices with hardware acceleration. Designed specifically for Advantech edge AI devices based on NVIDIA Jetson platforms",
+      "stars": 5,
+      "language": "Python",
+      "topics": [
+        "advantech",
+        "cv-toolkit",
+        "edgeai-container",
+        "inference-advantech-edge-container",
+        "ultralytics-yolo",
+        "wise-edge"
+      ]
+    },
+    "Alan-K-Biju-7/waresys-mvp": {
+      "full_name": "Alan-K-Biju-7/waresys-mvp",
+      "url": "https://github.com/Alan-K-Biju-7/waresys-mvp",
+      "description": "Waresys (Warehouse & Inventory Management System) is a full-stack OCR-driven invoice processing and stock management platform built with FastAPI, Celery, PostgreSQL, Redis, and React. It automates the flow from invoice upload → OCR parsing → vendor & item detection → stock updates, offering a real-time dashboard for analytics and alerts.",
+      "stars": 7,
+      "language": "Python",
+      "topics": []
+    },
+    "Alijanloo/Retail-Shelf-Monitoring": {
+      "full_name": "Alijanloo/Retail-Shelf-Monitoring",
+      "url": "https://github.com/Alijanloo/Retail-Shelf-Monitoring",
+      "description": "A real-time Retail Shelf Monitoring System using computer vision and machine learning. Detects out-of-stock products, misplaced items, and ensures planogram compliance through intelligent video analytics and a desktop management interface.",
+      "stars": 17,
+      "language": "Python",
+      "topics": [
+        "computer-vision",
+        "faiss",
+        "machine-learning",
+        "object-detection",
+        "openvino",
+        "postgresql",
+        "pyside6",
+        "realtime-inference",
+        "redis",
+        "retail-analytics",
+        "tracking",
+        "yolo"
+      ]
+    },
+    "AnEntrypoint/awesome-github": {
+      "full_name": "AnEntrypoint/awesome-github",
+      "url": "https://github.com/AnEntrypoint/awesome-github",
+      "description": "awesome projects on github",
+      "stars": 24,
+      "language": "JavaScript",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "awesomeness"
+      ]
+    },
+    "AppitStudio/awesome-jev": {
+      "full_name": "AppitStudio/awesome-jev",
+      "url": "https://github.com/AppitStudio/awesome-jev",
+      "description": "Curated Jev resources and runnable examples for typed AI decisions.",
+      "stars": 120,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "awesome",
+        "awesome-list",
+        "decision-making",
+        "jev",
+        "system-one",
+        "typesafe-ai"
+      ]
+    },
+    "Applied-Compute/ac2-cookbook": {
+      "full_name": "Applied-Compute/ac2-cookbook",
+      "url": "https://github.com/Applied-Compute/ac2-cookbook",
+      "description": "Cookbook for the Applied Compute Agent Cloud, AC2",
+      "stars": 11,
+      "language": "Python",
+      "topics": []
+    },
+    "ArkNill/docpick": {
+      "full_name": "ArkNill/docpick",
+      "url": "https://github.com/ArkNill/docpick",
+      "description": "Lightweight OCR + Local LLM → Schema-based Structured JSON Extraction",
+      "stars": 6,
+      "language": "Python",
+      "topics": [
+        "document-extraction",
+        "json",
+        "llm",
+        "mcp",
+        "ocr",
+        "python",
+        "structured-data"
+      ]
+    },
+    "AtlasCloudAI/awesome-happy-horse-prompts": {
+      "full_name": "AtlasCloudAI/awesome-happy-horse-prompts",
+      "url": "https://github.com/AtlasCloudAI/awesome-happy-horse-prompts",
+      "description": "Awesome Happy Horse 1.0 Prompts",
+      "stars": 7,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "awesome",
+        "awesome-list",
+        "generative-ai",
+        "happy-horse",
+        "prompt-engineering",
+        "prompts",
+        "text-to-video",
+        "video-generation"
+      ]
+    },
+    "AtlasCloudAI/awesome-minimax-h3-prompts": {
+      "full_name": "AtlasCloudAI/awesome-minimax-h3-prompts",
+      "url": "https://github.com/AtlasCloudAI/awesome-minimax-h3-prompts",
+      "description": "Curated MiniMax H3 video prompts — official showcase cases (brand film, motion graphics, narrative, e-commerce, game, industrial) with real previews via Atlas Cloud. 20 languages.",
+      "stars": 81,
+      "language": "TypeScript",
+      "topics": []
+    },
+    "AtlasCloudAI/awesome-seedance-2-prompts": {
+      "full_name": "AtlasCloudAI/awesome-seedance-2-prompts",
+      "url": "https://github.com/AtlasCloudAI/awesome-seedance-2-prompts",
+      "description": "awesome-seedance-2-prompt",
+      "stars": 11,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "awesome",
+        "awesome-list",
+        "generative-ai",
+        "prompt-engineering",
+        "prompts",
+        "seedance",
+        "seedance-2",
+        "text-to-video",
+        "video-generation"
+      ]
+    },
+    "AtlasCloudAI/awesome-seedance-2.5-prompts-skills": {
+      "full_name": "AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+      "url": "https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+      "description": "100+ curated Seedance 2.5 prompts with real video previews, plus an installable Agent Skill that optimizes prompts, creates storyboards, and generates videos via Seedance models.",
+      "stars": 305,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "artificial-intelligence",
+        "awesome-list",
+        "bytedance",
+        "generative-ai",
+        "image-to-video",
+        "multimodal",
+        "prompt-engineering",
+        "prompts",
+        "seedance",
+        "text-to-video",
+        "video-editing",
+        "video-generation"
+      ]
+    },
+    "Awesome-Image-Registration-Organization/awesome-image-registration": {
+      "full_name": "Awesome-Image-Registration-Organization/awesome-image-registration",
+      "url": "https://github.com/Awesome-Image-Registration-Organization/awesome-image-registration",
+      "description": "image registration related books, papers, videos, and toolboxes ",
+      "stars": 1561,
+      "language": "",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "image",
+        "image-processing",
+        "image-registration",
+        "medical-images",
+        "natural-images",
+        "point-cloud-registration",
+        "remote-sensing-image",
+        "slam"
+      ]
+    },
+    "BaiShuanghao/Awesome-Robotics-Manipulation": {
+      "full_name": "BaiShuanghao/Awesome-Robotics-Manipulation",
+      "url": "https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation",
+      "description": "A comprehensive list of papers about Robot Manipulation, including papers, codes, and related websites.",
+      "stars": 1202,
+      "language": "",
+      "topics": [
+        "diffusion-policy",
+        "grasping",
+        "imitation-learning",
+        "input-modeling",
+        "latent-learning",
+        "policy-learning",
+        "robot-manipulation",
+        "vision-language-action-model"
+      ]
+    },
+    "BinHPdev/awesome-algorithm-auto-tools": {
+      "full_name": "BinHPdev/awesome-algorithm-auto-tools",
+      "url": "https://github.com/BinHPdev/awesome-algorithm-auto-tools",
+      "description": "A curated collection of tools and frameworks for AI-driven automated model training — AutoResearch, HuggingFace Skills, AutoML, Self-Play, and more.",
+      "stars": 13,
+      "language": "Shell",
+      "topics": []
+    },
+    "BlockRunAI/awesome-OpenClaw-Money-Maker": {
+      "full_name": "BlockRunAI/awesome-OpenClaw-Money-Maker",
+      "url": "https://github.com/BlockRunAI/awesome-OpenClaw-Money-Maker",
+      "description": "🦞💰 Curated list of ways to make money with OpenClaw - automations, skills, services, and strategies",
+      "stars": 384,
+      "language": "JavaScript",
+      "topics": [
+        "awesome-list",
+        "mcp"
+      ]
+    },
+    "BrenchCC/Awesome-LLM-Research-Collections": {
+      "full_name": "BrenchCC/Awesome-LLM-Research-Collections",
+      "url": "https://github.com/BrenchCC/Awesome-LLM-Research-Collections",
+      "description": "Record interesting and meaningful papers and repositories seen daily.",
+      "stars": 19,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm",
+        "vlm"
+      ]
+    },
+    "CHXD0406/EcomFactor": {
+      "full_name": "CHXD0406/EcomFactor",
+      "url": "https://github.com/CHXD0406/EcomFactor",
+      "description": "",
+      "stars": 5,
+      "language": "Python",
+      "topics": []
+    },
+    "ChanCheeKean/DecodeAI": {
+      "full_name": "ChanCheeKean/DecodeAI",
+      "url": "https://github.com/ChanCheeKean/DecodeAI",
+      "description": "",
+      "stars": 87,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "ChaoYue0307/awesome-graph-engineering": {
+      "full_name": "ChaoYue0307/awesome-graph-engineering",
+      "url": "https://github.com/ChaoYue0307/awesome-graph-engineering",
+      "description": "🕸️ Engineer the organization, not just the agent. 698 curated resources · 9 design layers · 11 sections · 359 papers & preprints — a field guide, CC0 open dataset, and interactive atlas for graph-structured multi-agent systems: roles, topologies, handoffs, work graphs, state, gates, reliability, observability.",
+      "stars": 48,
+      "language": "Python",
+      "topics": [
+        "agent-evaluation",
+        "agent-framework",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflows",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "artificial-intelligence",
+        "autonomous-agents",
+        "awesome-list",
+        "dataset",
+        "distributed-systems",
+        "generative-ai",
+        "graph-engineering",
+        "large-language-models",
+        "llm",
+        "llm-agents",
+        "llm-orchestration",
+        "multi-agent-systems"
+      ]
+    },
+    "Chieler/Summer-2027-SWE-Internships": {
+      "full_name": "Chieler/Summer-2027-SWE-Internships",
+      "url": "https://github.com/Chieler/Summer-2027-SWE-Internships",
+      "description": "2027 Internship repo",
+      "stars": 31,
+      "language": "Python",
+      "topics": []
+    },
+    "ChunkyPanda29/ComfyUI-Pollinations-BYOP": {
+      "full_name": "ChunkyPanda29/ComfyUI-Pollinations-BYOP",
+      "url": "https://github.com/ChunkyPanda29/ComfyUI-Pollinations-BYOP",
+      "description": "The latest ComfyUI custom node for Pollinations.ai with BYOP (Bring Your Own Pollen) support for free and paid image, video and text generation.",
+      "stars": 5,
+      "language": "Python",
+      "topics": []
+    },
+    "Code2Collapse/ComfyUI-CustomNodePacks": {
+      "full_name": "Code2Collapse/ComfyUI-CustomNodePacks",
+      "url": "https://github.com/Code2Collapse/ComfyUI-CustomNodePacks",
+      "description": "Experimental nodes! This is a production suite for ComfyUI — SAM2.1/SAM3 segmentation, alpha matting, inpaint crop/stitch, VFX tools (EXR I/O, LUTs, render passes), video mask propagation, temporal anchors, VAE merging, spline editors, and auto-versioned output.",
+      "stars": 60,
+      "language": "Python",
+      "topics": []
+    },
+    "ColugoMum/Dataset": {
+      "full_name": "ColugoMum/Dataset",
+      "url": "https://github.com/ColugoMum/Dataset",
+      "description": ":sparkles:SKU级别的商品图像数据集汇总",
+      "stars": 92,
+      "language": "",
+      "topics": [
+        "datasets",
+        "deep-learning",
+        "image-recognition"
+      ]
+    },
+    "ColugoMum/Goods_Recognition": {
+      "full_name": "ColugoMum/Goods_Recognition",
+      "url": "https://github.com/ColugoMum/Goods_Recognition",
+      "description": "基于PP-ShiTu进行图像识别的训练、部署全流程教程",
+      "stars": 29,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "Cyclade-ai/cyclade": {
+      "full_name": "Cyclade-ai/cyclade",
+      "url": "https://github.com/Cyclade-ai/cyclade",
+      "description": "Open-source local AI browser engine & MCP server — 28.4M CPU ONNX model (0 cloud screenshots), pixel anti-prompt-injection, Commit Gate & 0-token .webmcp replay",
+      "stars": 35,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "browser-agent",
+        "browser-automation",
+        "cdp",
+        "computer-use",
+        "gui-agent",
+        "headless-chrome",
+        "llm-agents",
+        "local-ai",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "onnx",
+        "open-source",
+        "prompt-injection",
+        "qa-automation",
+        "typescript",
+        "web-agent",
+        "webmcp"
+      ]
+    },
+    "DeanZFC/sub2api-custom": {
+      "full_name": "DeanZFC/sub2api-custom",
+      "url": "https://github.com/DeanZFC/sub2api-custom",
+      "description": "基于 Sub2API 的非官方可扩展衍生版。",
+      "stars": 23,
+      "language": "Go",
+      "topics": [
+        "api-gateway",
+        "codex",
+        "docker",
+        "openai",
+        "postgresql",
+        "quota-management",
+        "redis",
+        "sub2api"
+      ]
+    },
+    "DeprecatedLuke/oh-my-singularity": {
+      "full_name": "DeprecatedLuke/oh-my-singularity",
+      "url": "https://github.com/DeprecatedLuke/oh-my-singularity",
+      "description": "A task based orchestration TUI for oh-my-pi agent harness enabling highly parallel agentic development.",
+      "stars": 26,
+      "language": "TypeScript",
+      "topics": []
+    },
+    "DereC4/internships-and-newgrad": {
+      "full_name": "DereC4/internships-and-newgrad",
+      "url": "https://github.com/DereC4/internships-and-newgrad",
+      "description": "I used this during college, to save time, so maybe it will help you too! My own aggregated, deduplicated list of 2027-2028 Tech Internships and New Grad positions. ",
+      "stars": 146,
+      "language": "Go",
+      "topics": [
+        "college",
+        "computer-science",
+        "cs-internship",
+        "data-science",
+        "hiring",
+        "intern",
+        "internship",
+        "internships",
+        "interviews",
+        "job",
+        "job-search",
+        "jobs",
+        "recruiting",
+        "software-internships",
+        "summer-2027",
+        "summer-internship",
+        "swe",
+        "swe-internships",
+        "university",
+        "ut-austin"
+      ]
+    },
+    "Dicklesworthstone/remote_compilation_helper": {
+      "full_name": "Dicklesworthstone/remote_compilation_helper",
+      "url": "https://github.com/Dicklesworthstone/remote_compilation_helper",
+      "description": "Intercepts cargo/gcc builds from AI coding agents via hooks and transparently routes them to remote worker machines, returning artifacts as if compiled locally",
+      "stars": 78,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "compilation",
+        "developer-tools",
+        "distributed-computing",
+        "rust"
+      ]
+    },
+    "DirtyHarryLYL/LLM-in-Vision": {
+      "full_name": "DirtyHarryLYL/LLM-in-Vision",
+      "url": "https://github.com/DirtyHarryLYL/LLM-in-Vision",
+      "description": "Recent LLM-based CV and related works. Welcome to comment/contribute!",
+      "stars": 868,
+      "language": "",
+      "topics": []
+    },
+    "DoongLi/Awesome-Scene-Change-Detection": {
+      "full_name": "DoongLi/Awesome-Scene-Change-Detection",
+      "url": "https://github.com/DoongLi/Awesome-Scene-Change-Detection",
+      "description": "This repo contains a curative list of scene change detection(SCD), including papers, videos, codes, and related websites.",
+      "stars": 171,
+      "language": "",
+      "topics": [
+        "awesome",
+        "change-detection",
+        "scene-change-detection"
+      ]
+    },
+    "EnjunDu/awesome-working-agent": {
+      "full_name": "EnjunDu/awesome-working-agent",
+      "url": "https://github.com/EnjunDu/awesome-working-agent",
+      "description": "",
+      "stars": 81,
+      "language": "",
+      "topics": []
+    },
+    "FengxianJi/The-Library-of-AI-Scientist": {
+      "full_name": "FengxianJi/The-Library-of-AI-Scientist",
+      "url": "https://github.com/FengxianJi/The-Library-of-AI-Scientist",
+      "description": "Over the next month, we will implement the comprehensive paper retrieval and organization system to make this AI-Scientist agent project more concrete.",
+      "stars": 15,
+      "language": "Python",
+      "topics": []
+    },
+    "FurkanGozukara/FurkanGozukara": {
+      "full_name": "FurkanGozukara/FurkanGozukara",
+      "url": "https://github.com/FurkanGozukara/FurkanGozukara",
+      "description": "Who is Dr. Furkan Gözükara",
+      "stars": 16,
+      "language": "Python",
+      "topics": []
+    },
+    "Glucksberg/cristalina-v4": {
+      "full_name": "Glucksberg/cristalina-v4",
+      "url": "https://github.com/Glucksberg/cristalina-v4",
+      "description": "Governed memory kernel for AI agents: native Hermes provider, semantic maturation, auditable canon/wiki, and OpenClaw/Hermes integration.",
+      "stars": 9,
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "ai-memory",
+        "governed-memory",
+        "hermes-agent",
+        "knowledge-graph",
+        "llm-memory",
+        "memory-architecture",
+        "openclaw",
+        "typescript"
+      ]
+    },
+    "HA2345567/awesome-autonomus-ai-agents": {
+      "full_name": "HA2345567/awesome-autonomus-ai-agents",
+      "url": "https://github.com/HA2345567/awesome-autonomus-ai-agents",
+      "description": "1,200+ curated autonomous AI agents, orchestration frameworks, production MCP servers, A2A protocols, sandboxes, and OWASP ASI security tools across 20+ verticals.",
+      "stars": 19,
+      "language": "",
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "ai",
+        "ai-agents",
+        "ai-frameworks",
+        "ai-tools",
+        "artificial-intelligence",
+        "automation",
+        "autonomous-agents",
+        "autonomous-agents-",
+        "awesome-list",
+        "awesome-lists",
+        "coding-assistant",
+        "curated-list",
+        "developer-tools",
+        "llm",
+        "llm-agents",
+        "multi-agent",
+        "open-source"
+      ]
+    },
+    "HQarroum/awesome-iot": {
+      "full_name": "HQarroum/awesome-iot",
+      "url": "https://github.com/HQarroum/awesome-iot",
+      "description": "🤖 A curated list of awesome Internet of Things projects and resources.",
+      "stars": 4593,
+      "language": "",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "embedded-systems",
+        "hacktoberfest",
+        "hardware",
+        "internet-of-things",
+        "iot"
+      ]
+    },
+    "Htet-ThuAung/sku110k-yolov8-shelf-detector": {
+      "full_name": "Htet-ThuAung/sku110k-yolov8-shelf-detector",
+      "url": "https://github.com/Htet-ThuAung/sku110k-yolov8-shelf-detector",
+      "description": "Real-time retail shelf-item detection and counting using YOLOv8 and FastAPI, trained on the SKU110K dataset.",
+      "stars": 5,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "IBM-Labs/developer-tutorials": {
+      "full_name": "IBM-Labs/developer-tutorials",
+      "url": "https://github.com/IBM-Labs/developer-tutorials",
+      "description": "Repo for the storing of code and examples from tutorials.",
+      "stars": 9,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "Infrasity-Labs/developer-marketing-jobs": {
+      "full_name": "Infrasity-Labs/developer-marketing-jobs",
+      "url": "https://github.com/Infrasity-Labs/developer-marketing-jobs",
+      "description": "Daily Developer marketing job listings",
+      "stars": 44,
+      "language": "Python",
+      "topics": [
+        "careers",
+        "community",
+        "developer",
+        "devrel",
+        "hiring",
+        "job-board",
+        "jobs",
+        "marketing",
+        "open-source"
+      ]
+    },
+    "Jack-cky/SupermarketScanner": {
+      "full_name": "Jack-cky/SupermarketScanner",
+      "url": "https://github.com/Jack-cky/SupermarketScanner",
+      "description": "An AI camera system that streamlines the checkout process and helps prevent shoplifting at supermarket self-checkout counters.",
+      "stars": 28,
+      "language": "Python",
+      "topics": [
+        "object-detection",
+        "shoplifting-prevention",
+        "supermarket"
+      ]
+    },
+    "Jenqyang/Awesome-AI-Agents": {
+      "full_name": "Jenqyang/Awesome-AI-Agents",
+      "url": "https://github.com/Jenqyang/Awesome-AI-Agents",
+      "description": "A collection of autonomous agents 🤖️ powered by LLM.",
+      "stars": 1296,
+      "language": "JavaScript",
+      "topics": [
+        "agent",
+        "agents",
+        "llm",
+        "llm-powered-agents",
+        "multi-agent"
+      ]
+    },
+    "Jev-Engineering/cookbook": {
+      "full_name": "Jev-Engineering/cookbook",
+      "url": "https://github.com/Jev-Engineering/cookbook",
+      "description": "Build typed Jev decisions with offline-first Jupyter notebook recipes for Choice, Noul, Score, and Box.",
+      "stars": 49,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "cookbook",
+        "jev",
+        "jupyter-notebook",
+        "library",
+        "python",
+        "system-one",
+        "tutorials",
+        "typed-decisions",
+        "typesafe"
+      ]
+    },
+    "Jianqiuer/Awesome6DPoseEstimation": {
+      "full_name": "Jianqiuer/Awesome6DPoseEstimation",
+      "url": "https://github.com/Jianqiuer/Awesome6DPoseEstimation",
+      "description": "",
+      "stars": 319,
+      "language": "Python",
+      "topics": []
+    },
+    "Jingchensun/Awesome-Multimodal-OPD": {
+      "full_name": "Jingchensun/Awesome-Multimodal-OPD",
+      "url": "https://github.com/Jingchensun/Awesome-Multimodal-OPD",
+      "description": "Recent Advances in On-Policy Distillation for Multimodal LLMs",
+      "stars": 53,
+      "language": "HTML",
+      "topics": []
+    },
+    "JiwenJ/Awesome-LLM-Tech-Report": {
+      "full_name": "JiwenJ/Awesome-LLM-Tech-Report",
+      "url": "https://github.com/JiwenJ/Awesome-LLM-Tech-Report",
+      "description": "A curated list of technical reports from large language models and foundation models, covering LLMs, multimodal, speech, video, robotics and training infrastructure.",
+      "stars": 9,
+      "language": "",
+      "topics": []
+    },
+    "JuneYaooo/awesome-ai-media": {
+      "full_name": "JuneYaooo/awesome-ai-media",
+      "url": "https://github.com/JuneYaooo/awesome-ai-media",
+      "description": " A curated list of 150+ AI-powered video creation, social media automation, and content creator tools — with comparison tables and weekly updates. ",
+      "stars": 80,
+      "language": "",
+      "topics": [
+        "ai-tools",
+        "ai-video",
+        "automation",
+        "awesome",
+        "awesome-list",
+        "content-creation",
+        "content-creator",
+        "curated-list",
+        "generative-ai",
+        "open-source",
+        "self-media",
+        "short-video",
+        "social-media",
+        "social-media-automation",
+        "subtitle-generation",
+        "text-to-video",
+        "tiktok",
+        "video-editing",
+        "video-generation",
+        "youtube-shorts"
+      ]
+    },
+    "K-saif/Empty-Shelf-Alert-System": {
+      "full_name": "K-saif/Empty-Shelf-Alert-System",
+      "url": "https://github.com/K-saif/Empty-Shelf-Alert-System",
+      "description": "Real-time YOLO11-based empty shelf detection and analytics with interval inference for cameras and retail dashboards.",
+      "stars": 7,
+      "language": "Python",
+      "topics": [
+        "empty-space-calculation",
+        "empty-space-detection",
+        "object-detection",
+        "product-detection",
+        "retail-shop",
+        "shelf-row-counting",
+        "supermarket",
+        "ultralytics",
+        "yolo"
+      ]
+    },
+    "Kanishka-K07/Visionvend": {
+      "full_name": "Kanishka-K07/Visionvend",
+      "url": "https://github.com/Kanishka-K07/Visionvend",
+      "description": "",
+      "stars": 21,
+      "language": "JavaScript",
+      "topics": []
+    },
+    "Labellerr/Hands-On-Learning-in-Computer-Vision": {
+      "full_name": "Labellerr/Hands-On-Learning-in-Computer-Vision",
+      "url": "https://github.com/Labellerr/Hands-On-Learning-in-Computer-Vision",
+      "description": "Hands-On Learning in Computer Vision",
+      "stars": 607,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "Leeroo-AI/kapso": {
+      "full_name": "Leeroo-AI/kapso",
+      "url": "https://github.com/Leeroo-AI/kapso",
+      "description": "Kapso by Leeroo: an engine that runs experiments toward an objective, deploys the best solution on your stack and learns from every run into a bank of lessons with a credence score and a boundary. First on RelBench and ALE-Bench, top open-source on MLE-Bench, above every human contestant at IOAI 2026.",
+      "stars": 232,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ale-bench",
+        "autoresearch",
+        "continual-learning",
+        "deployment",
+        "experimentation",
+        "harness",
+        "ioai",
+        "llm-agents",
+        "machine-learning",
+        "mle-bench",
+        "optimization",
+        "relbench"
+      ]
+    },
+    "LowEntropyAI/awesome-proactive-ai": {
+      "full_name": "LowEntropyAI/awesome-proactive-ai",
+      "url": "https://github.com/LowEntropyAI/awesome-proactive-ai",
+      "description": "A curated collection of proactive AI agents and assistants, spanning personal agents, streaming multimodal interaction, and domain-specific assistance.",
+      "stars": 80,
+      "language": "JavaScript",
+      "topics": [
+        "agent",
+        "awesome-list",
+        "computer-human-interaction",
+        "multimodal",
+        "personal-agent",
+        "proactive",
+        "streaming"
+      ]
+    },
+    "Lyz103/LLM-Agent-Paper-daily": {
+      "full_name": "Lyz103/LLM-Agent-Paper-daily",
+      "url": "https://github.com/Lyz103/LLM-Agent-Paper-daily",
+      "description": "Automatically Update LLM-Agent Papers Daily using Github Actions (Update Every 12th hours)",
+      "stars": 20,
+      "language": "Python",
+      "topics": [
+        "llm",
+        "llm-agent"
+      ]
+    },
+    "ManUtopiK/awesome-stars": {
+      "full_name": "ManUtopiK/awesome-stars",
+      "url": "https://github.com/ManUtopiK/awesome-stars",
+      "description": "⭑ A curated list of my GitHub stars! ⭑",
+      "stars": 49,
+      "language": "Python",
+      "topics": [
+        "awesome",
+        "stargazers",
+        "stars"
+      ]
+    },
+    "Manavarya09/public-apis-live": {
+      "full_name": "Manavarya09/public-apis-live",
+      "url": "https://github.com/Manavarya09/public-apis-live",
+      "description": "Every public API in one place — aggregated, deduped, and auto-checked for reachability. Refreshed daily. npm + Claude plugin + live search.",
+      "stars": 167,
+      "language": "TypeScript",
+      "topics": [
+        "api",
+        "api-list",
+        "apis",
+        "claude",
+        "developer-tools",
+        "free-apis",
+        "mcp",
+        "nextjs",
+        "npm-package",
+        "public-apis"
+      ]
+    },
+    "Mengqi-Lei/awesome-object-counting": {
+      "full_name": "Mengqi-Lei/awesome-object-counting",
+      "url": "https://github.com/Mengqi-Lei/awesome-object-counting",
+      "description": "Awesome object counting papers, datasets, leaderboards and tutorials.",
+      "stars": 12,
+      "language": "Python",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "computer-vision",
+        "multimodal",
+        "object-counting",
+        "vision-language-model"
+      ]
+    },
+    "Mrpachimari0704/MidState-Yolo": {
+      "full_name": "Mrpachimari0704/MidState-Yolo",
+      "url": "https://github.com/Mrpachimari0704/MidState-Yolo",
+      "description": "Midstate-YOLO is a YOLO variant with improved recognition speed and detection accuracy.",
+      "stars": 433,
+      "language": "Python",
+      "topics": []
+    },
+    "NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment": {
+      "full_name": "NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment",
+      "url": "https://github.com/NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment",
+      "description": "A GenAI-powered catalog enrichment system that transforms basic product images into comprehensive, rich catalog",
+      "stars": 52,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "catalog",
+        "diffusion-models",
+        "genai",
+        "llm",
+        "nemotron",
+        "vlm"
+      ]
+    },
+    "NVIDIA-NeMo/Gym": {
+      "full_name": "NVIDIA-NeMo/Gym",
+      "url": "https://github.com/NVIDIA-NeMo/Gym",
+      "description": "Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model",
+      "stars": 1453,
+      "language": "Python",
+      "topics": [
+        "agent-evaluation",
+        "agents",
+        "ai-agents",
+        "benchmark",
+        "coding-agents",
+        "evaluations",
+        "gym-environment",
+        "llm-evaluation",
+        "llms",
+        "reinforcement-learning-environment",
+        "reinforcementlearning",
+        "rl-environments",
+        "sandbox"
+      ]
+    },
+    "NY1024/AgentSafety-Papers": {
+      "full_name": "NY1024/AgentSafety-Papers",
+      "url": "https://github.com/NY1024/AgentSafety-Papers",
+      "description": "Daily Tracking of LLM Agent Security Papers on arXiv",
+      "stars": 24,
+      "language": "Python",
+      "topics": []
+    },
+    "Nicolas99-9/llm-agent-simulation-papers": {
+      "full_name": "Nicolas99-9/llm-agent-simulation-papers",
+      "url": "https://github.com/Nicolas99-9/llm-agent-simulation-papers",
+      "description": "Daily curated arXiv papers on LLM agent simulation, multi-agent systems, city/society simulation, and agent training & alignment. Auto-updated feed classified by Claude.",
+      "stars": 26,
+      "language": "",
+      "topics": [
+        "agent-based-modeling",
+        "agent-simulation",
+        "ai-alignment",
+        "ai-research",
+        "artificial-intelligence",
+        "arxiv",
+        "arxiv-papers",
+        "awesome-list",
+        "bedrock",
+        "city-simulation",
+        "claude",
+        "daily-papers",
+        "generative-agents",
+        "llm",
+        "llm-agent-simulation",
+        "llm-agents",
+        "multi-agent-systems",
+        "paper-list",
+        "research-papers",
+        "rlhf"
+      ]
+    },
+    "OSSDrop/OSSDrop": {
+      "full_name": "OSSDrop/OSSDrop",
+      "url": "https://github.com/OSSDrop/OSSDrop",
+      "description": "Discover and launch open-source software. OSSDrop is a community-curated Product Hunt alternative where developers share projects, find tools, vote, and discuss.",
+      "stars": 115,
+      "language": "Python",
+      "topics": [
+        "awesome-list",
+        "community-directory",
+        "curated-list",
+        "developer-tools",
+        "directory",
+        "open-source",
+        "open-source-projects",
+        "opensource-projects",
+        "oss",
+        "ossdrop",
+        "product-hunt-alternatives",
+        "project-showcase"
+      ]
+    },
+    "OpenBMB/MiniCPM-V-Apps": {
+      "full_name": "OpenBMB/MiniCPM-V-Apps",
+      "url": "https://github.com/OpenBMB/MiniCPM-V-Apps",
+      "description": "MiniCPM-V apps — fully offline multimodal chat on iOS / Android / HarmonyOS",
+      "stars": 580,
+      "language": "Swift",
+      "topics": [
+        "android",
+        "harmonyos",
+        "ios",
+        "minicpm",
+        "minicpm-v"
+      ]
+    },
+    "ParallelDots/generic-sku-detection-benchmark": {
+      "full_name": "ParallelDots/generic-sku-detection-benchmark",
+      "url": "https://github.com/ParallelDots/generic-sku-detection-benchmark",
+      "description": "Benchmark and Leaderboard for Generic SKU Detection",
+      "stars": 51,
+      "language": "",
+      "topics": []
+    },
+    "Picovoice/pico-cookbook": {
+      "full_name": "Picovoice/pico-cookbook",
+      "url": "https://github.com/Picovoice/pico-cookbook",
+      "description": "On-device AI recipes for building private, real-time applications with production-grade voice, language, and vision SDKs. Ready-to-use, open-source code examples.",
+      "stars": 118,
+      "language": "C",
+      "topics": [
+        "android",
+        "edge-ai",
+        "edge-ai-agents",
+        "ios",
+        "language-model",
+        "language-models",
+        "linux",
+        "macos",
+        "mcu",
+        "multimodal-ai",
+        "on-device-ai",
+        "on-device-deep-learning",
+        "on-device-language-model",
+        "on-device-voice-recognition",
+        "raspberry-pi",
+        "tinyml",
+        "vision-language-model",
+        "voice-ai",
+        "wasm",
+        "windows"
+      ]
+    },
+    "Premchand006/awesome-physical-ai": {
+      "full_name": "Premchand006/awesome-physical-ai",
+      "url": "https://github.com/Premchand006/awesome-physical-ai",
+      "description": "Vendor-neutral field guide to Physical AI: edge-AI chips & NPUs (Jetson, Hailo, Qualcomm, Intel, Axelera), precision-labeled hardware comparisons, VLA & world models, robotics applications",
+      "stars": 9,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-accelerator",
+        "awesome",
+        "chips",
+        "hailo",
+        "humanoid-robots",
+        "intel",
+        "jetson",
+        "lerobot",
+        "machine-learning",
+        "npu",
+        "nvidia",
+        "openvino",
+        "physical-ai",
+        "qualcomm",
+        "robotics",
+        "technology",
+        "vision-language-action",
+        "vla",
+        "world-models"
+      ]
+    },
+    "PrinceArora-4/smart-trolley": {
+      "full_name": "PrinceArora-4/smart-trolley",
+      "url": "https://github.com/PrinceArora-4/smart-trolley",
+      "description": "A computer vision–powered smart self-checkout system that combines YOLOv11 for real-time product detection and Flask for a seamless, interactive billing interface — designed to revolutionize the retail experience.",
+      "stars": 7,
+      "language": "Python",
+      "topics": [
+        "computer-vision",
+        "custom-dataset",
+        "flask",
+        "html",
+        "image-preprocessing",
+        "javascript",
+        "jquery",
+        "machine-learning",
+        "object-detection",
+        "opencv",
+        "python",
+        "real-time",
+        "roboflow",
+        "self-checkout",
+        "smart-trolley",
+        "tailwindcss",
+        "toastr",
+        "ultralytics",
+        "yolov11"
+      ]
+    },
+    "QwenAudio/qwen-audio-agent": {
+      "full_name": "QwenAudio/qwen-audio-agent",
+      "url": "https://github.com/QwenAudio/qwen-audio-agent",
+      "description": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
+      "stars": 3435,
+      "language": "JavaScript",
+      "topics": [
+        "acp",
+        "agent",
+        "agentic-ai",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "opencode",
+        "speech-recognition",
+        "text-to-speech",
+        "voice-agent",
+        "voice-ai",
+        "voice-chat"
+      ]
+    },
+    "RLinf/RLinf-Hub": {
+      "full_name": "RLinf/RLinf-Hub",
+      "url": "https://github.com/RLinf/RLinf-Hub",
+      "description": "",
+      "stars": 5,
+      "language": "Python",
+      "topics": []
+    },
+    "Sara12-2/Sara12-2": {
+      "full_name": "Sara12-2/Sara12-2",
+      "url": "https://github.com/Sara12-2/Sara12-2",
+      "description": "Sara Manzoor's GitHub Profile — A modern, animated README showcasing a 4.0 CGPA CS student, Full-Stack Developer (Flask + MySQL), and AI/ML Engineer with 30+ certifications and live GitHub stats.",
+      "stars": 15,
+      "language": "",
+      "topics": [
+        "achievements",
+        "certificates",
+        "internships",
+        "my-introduction",
+        "projects",
+        "skills"
+      ]
+    },
+    "Sara12-2/Smart_Retail_Shelf_Monitoring_with_YOLOv8": {
+      "full_name": "Sara12-2/Smart_Retail_Shelf_Monitoring_with_YOLOv8",
+      "url": "https://github.com/Sara12-2/Smart_Retail_Shelf_Monitoring_with_YOLOv8",
+      "description": "This project uses YOLOv8 for real-time retail shelf monitoring by detecting and counting products from video feeds. It provides live inventory tracking, low-stock alerts, and a user-friendly Tkinter dashboard for efficient retail management.",
+      "stars": 7,
+      "language": "Python",
+      "topics": [
+        "computer-vision",
+        "opencv",
+        "pillow",
+        "python",
+        "tkinter",
+        "ultralytics",
+        "yolov8"
+      ]
+    },
+    "Shawon5030/Computer-Vision": {
+      "full_name": "Shawon5030/Computer-Vision",
+      "url": "https://github.com/Shawon5030/Computer-Vision",
+      "description": "Welcome to the CV Projects repository! Dive into the world of computer vision with a curated collection of projects showcasing face detection, object recognition, image classification, and more.",
+      "stars": 9,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "SimplifyJobs/Summer2027-Internships": {
+      "full_name": "SimplifyJobs/Summer2027-Internships",
+      "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+      "stars": 48737,
+      "language": "Python",
+      "topics": [
+        "data-science",
+        "fall-2026",
+        "github",
+        "internship",
+        "internships",
+        "interview-preparation",
+        "jobs",
+        "software-engineering",
+        "university"
+      ]
+    },
+    "Snowflake-Labs/sf-samples": {
+      "full_name": "Snowflake-Labs/sf-samples",
+      "url": "https://github.com/Snowflake-Labs/sf-samples",
+      "description": "Sample files, code snippets and downloads for Snowflake labs and tutorials.",
+      "stars": 307,
+      "language": "",
+      "topics": [
+        "samples",
+        "snowflake",
+        "tutorials"
+      ]
+    },
+    "Sogni-AI/sogni-creative-agent-skill": {
+      "full_name": "Sogni-AI/sogni-creative-agent-skill",
+      "url": "https://github.com/Sogni-AI/sogni-creative-agent-skill",
+      "description": "",
+      "stars": 30,
+      "language": "JavaScript",
+      "topics": []
+    },
+    "Sperax/sperax-crypto-mcp": {
+      "full_name": "Sperax/sperax-crypto-mcp",
+      "url": "https://github.com/Sperax/sperax-crypto-mcp",
+      "description": "MCP server and plugin for Sperax Protocol – USDs, SPA, veSPA & Demeter on Arbitrum and BNB Chain. Listed on Anthropic's official MCP Registry.",
+      "stars": 16,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "claude",
+        "crypto",
+        "crypto-bot",
+        "cryptobot",
+        "cryptocurrency",
+        "defi",
+        "defi-trading",
+        "erc8004",
+        "mcp",
+        "skills",
+        "stablecoin",
+        "trading",
+        "trading-bot",
+        "tradingbot",
+        "x402"
+      ]
+    },
+    "Sperax/sweep": {
+      "full_name": "Sperax/sweep",
+      "url": "https://github.com/Sperax/sweep",
+      "description": "Multi-chain dust sweeper that consolidates small token balances into DeFi yield. Supports Ethereum, Base, Arbitrum, Polygon, Solana & more. Gasless transactions via ERC-4337 account abstraction. MEV-protected swaps through CoW Protocol. Route dust to Aave, Yearn, Lido, Beefy & Jito yield vaults.",
+      "stars": 14,
+      "language": "Solidity",
+      "topics": [
+        "crypto",
+        "cryptocurency",
+        "defi",
+        "mcp"
+      ]
+    },
+    "Sperax/x402-stablecoin": {
+      "full_name": "Sperax/x402-stablecoin",
+      "url": "https://github.com/Sperax/x402-stablecoin",
+      "description": "x402 payment protocol enabling AI agents to autonomously pay for APIs on Arbitrum. Features Sperax USDs stablecoin with auto-yield, payment channels for streaming micropayments, on-chain subscriptions, and a tool registry marketplace. Includes TypeScript SDK, Express middleware, and upgradeable smart contracts.",
+      "stars": 13,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "crypto",
+        "cryptocurrency",
+        "decentralized",
+        "defi",
+        "mcp",
+        "sperax",
+        "stablecoin",
+        "usds",
+        "x402"
+      ]
+    },
+    "Sri-Krishna-V/awesome-adk-agents": {
+      "full_name": "Sri-Krishna-V/awesome-adk-agents",
+      "url": "https://github.com/Sri-Krishna-V/awesome-adk-agents",
+      "description": "A curated list for building AI agents with Google's Agent Development Kit (ADK): official SDKs and recipes, templates, community projects, courses and hackathon winners. Updated for ADK 2.x.",
+      "stars": 366,
+      "language": "Python",
+      "topics": [
+        "adk",
+        "adk-python",
+        "adk-web",
+        "agent-samples",
+        "agentic-ai",
+        "agents",
+        "awesome",
+        "awesome-list",
+        "gemini-ai",
+        "google-adk",
+        "multi-agent-systems",
+        "templates"
+      ]
+    },
+    "SuDIS-ZJU/Data-Quality-for-Vision-Language-Models": {
+      "full_name": "SuDIS-ZJU/Data-Quality-for-Vision-Language-Models",
+      "url": "https://github.com/SuDIS-ZJU/Data-Quality-for-Vision-Language-Models",
+      "description": "",
+      "stars": 35,
+      "language": "",
+      "topics": []
+    },
+    "Sumanth077/Hands-On-AI-Engineering": {
+      "full_name": "Sumanth077/Hands-On-AI-Engineering",
+      "url": "https://github.com/Sumanth077/Hands-On-AI-Engineering",
+      "description": "A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.",
+      "stars": 4259,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "generative-ai",
+        "llms",
+        "mcp",
+        "ocr",
+        "python",
+        "rag"
+      ]
+    },
+    "TaobaoandTmallGroupCareers/TaobaoandTmallGroup-research-collection": {
+      "full_name": "TaobaoandTmallGroupCareers/TaobaoandTmallGroup-research-collection",
+      "url": "https://github.com/TaobaoandTmallGroupCareers/TaobaoandTmallGroup-research-collection",
+      "description": "This is a detailed repository listing recent academic papers and relevant achievements of Taobao and Tmall Group",
+      "stars": 37,
+      "language": "",
+      "topics": []
+    },
+    "Tar-ive/ML_Newgrad_2027": {
+      "full_name": "Tar-ive/ML_Newgrad_2027",
+      "url": "https://github.com/Tar-ive/ML_Newgrad_2027",
+      "description": "2027 ML new graduate job list updated hourly",
+      "stars": 8,
+      "language": "Python",
+      "topics": [
+        "applications",
+        "coderpad",
+        "fulltime",
+        "jobs",
+        "ml-engineering",
+        "newgrad",
+        "newgrad-roles",
+        "position",
+        "posting",
+        "software-engineering",
+        "univerisity"
+      ]
+    },
+    "Technetium1/stars": {
+      "full_name": "Technetium1/stars",
+      "url": "https://github.com/Technetium1/stars",
+      "description": "My stars. View raw for full list.",
+      "stars": 7,
+      "language": "",
+      "topics": []
+    },
+    "Tencent/WeMM-Ecom": {
+      "full_name": "Tencent/WeMM-Ecom",
+      "url": "https://github.com/Tencent/WeMM-Ecom",
+      "description": "WeMM-Ecom is a family of multimodal foundation models by the WeChat Vision Team at Tencent, built for frontier E-commerce understanding and SoTA general vision-language performance.",
+      "stars": 101,
+      "language": "Shell",
+      "topics": [
+        "e-commerce",
+        "mllms",
+        "multimodal"
+      ]
+    },
+    "Thomashighbaugh/stars": {
+      "full_name": "Thomashighbaugh/stars",
+      "url": "https://github.com/Thomashighbaugh/stars",
+      "description": "A curated list of my GitHub stars!",
+      "stars": 23,
+      "language": "",
+      "topics": [
+        "github",
+        "repositories",
+        "repository",
+        "star",
+        "starred",
+        "starred-repositories"
+      ]
+    },
+    "Tiggy-Chan/bako": {
+      "full_name": "Tiggy-Chan/bako",
+      "url": "https://github.com/Tiggy-Chan/bako",
+      "description": "Agent-First, 8-modality on-device AI workbench for Android — one local Agent orchestrating Chat, Decision, Image, Music, Video, TTS, ASR & OCR offline with Hexagon NPU, MCP & Bako-chan.",
+      "stars": 91,
+      "language": "Kotlin",
+      "topics": [
+        "agent-first",
+        "ai-agent",
+        "android",
+        "hexagon-npu",
+        "llama-cpp",
+        "local-ai",
+        "mcp",
+        "multimodal",
+        "offline-ai",
+        "on-device-ai"
+      ]
+    },
+    "Tongji-CAC-Lab/Awesome-World-Models-for-LLM-Agents": {
+      "full_name": "Tongji-CAC-Lab/Awesome-World-Models-for-LLM-Agents",
+      "url": "https://github.com/Tongji-CAC-Lab/Awesome-World-Models-for-LLM-Agents",
+      "description": "",
+      "stars": 5,
+      "language": "Python",
+      "topics": []
+    },
+    "Trac-Systems/openmayhem": {
+      "full_name": "Trac-Systems/openmayhem",
+      "url": "https://github.com/Trac-Systems/openmayhem",
+      "description": "OpenMayhem is an open-source and decentralized inference router for consumer & pro hardware. Providers earn, users/agents access cheap inference.",
+      "stars": 22,
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "ai",
+        "earn",
+        "inference",
+        "models",
+        "open-weights",
+        "openrouter",
+        "router",
+        "skills"
+      ]
+    },
+    "V01dMur10c/awesome-agent-rl-environments": {
+      "full_name": "V01dMur10c/awesome-agent-rl-environments",
+      "url": "https://github.com/V01dMur10c/awesome-agent-rl-environments",
+      "description": "A curated list of training & evaluation environments for LLM/VLM agents (SWE-Gym, GEM, RAGEN, AgentGym, WebArena, OSWorld, ToolBench…). Updated weekly.",
+      "stars": 13,
+      "language": "",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-rl",
+        "awesome",
+        "awesome-list",
+        "benchmark",
+        "browser-agent",
+        "computer-use-agent",
+        "evaluation",
+        "grpo",
+        "gym",
+        "llm",
+        "llm-agent",
+        "ppo",
+        "reinforcement-learning",
+        "rl",
+        "tool-use",
+        "vla",
+        "web-agent"
+      ]
+    },
+    "VIJAYAPANDIANT/AI-ML-Learning": {
+      "full_name": "VIJAYAPANDIANT/AI-ML-Learning",
+      "url": "https://github.com/VIJAYAPANDIANT/AI-ML-Learning",
+      "description": "Complete AI/ML & Generative AI masterclass featuring 345+ production notebooks and 18 real-world projects. Covers Python, Data Science, Scikit-Learn, PyTorch, TensorFlow, Transformers, LLMs, Vector DBs, Hybrid RAG, and Autonomous AI Agents.",
+      "stars": 5,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "ai-agents",
+        "artificial-intelligence",
+        "data-analysis",
+        "data-science",
+        "deep-learning",
+        "generative-ai",
+        "langchain",
+        "llamaindex",
+        "llm",
+        "machine-learning",
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "python",
+        "pytorch",
+        "rag",
+        "scikit-learn",
+        "tensorflow",
+        "transformers",
+        "vector-database"
+      ]
+    },
+    "Vincentqyw/cv-arxiv-daily": {
+      "full_name": "Vincentqyw/cv-arxiv-daily",
+      "url": "https://github.com/Vincentqyw/cv-arxiv-daily",
+      "description": "🎓Automatically Update CV Papers Daily using Github Actions",
+      "stars": 1526,
+      "language": "Python",
+      "topics": [
+        "3d-reconstruction",
+        "arxiv",
+        "cv",
+        "deep-learning",
+        "image-matching",
+        "lidar",
+        "localization",
+        "mapping",
+        "nerf",
+        "paper",
+        "paperwithcode",
+        "robotics",
+        "sfm",
+        "slam",
+        "structure-from-motion"
+      ]
+    },
+    "Wei-Shaw/sub2api": {
+      "full_name": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "stars": 48149,
+      "language": "Go",
+      "topics": [
+        "2api",
+        "antigravity2api",
+        "cc2api",
+        "claude",
+        "claude-code",
+        "codex",
+        "crs",
+        "crs2",
+        "gemini"
+      ]
+    },
+    "WingEdge777/daily-papers": {
+      "full_name": "WingEdge777/daily-papers",
+      "url": "https://github.com/WingEdge777/daily-papers",
+      "description": "Daily Papers - 自动化每日精选 arxiv 论文",
+      "stars": 23,
+      "language": "Python",
+      "topics": []
+    },
+    "YamilAyma/enlaces-para-desarrolladores": {
+      "full_name": "YamilAyma/enlaces-para-desarrolladores",
+      "url": "https://github.com/YamilAyma/enlaces-para-desarrolladores",
+      "description": "🚀⭐ Mi lista con enlaces a herramientas, boletines, blogs y entre otros recursos para desarrolladores (Se actualiza a menudo) 🔥",
+      "stars": 18,
+      "language": "TypeScript",
+      "topics": [
+        "colecciones",
+        "dev",
+        "list",
+        "markdown",
+        "recursos",
+        "topics"
+      ]
+    },
+    "YanjieZe/awesome-humanoid-robot-learning": {
+      "full_name": "YanjieZe/awesome-humanoid-robot-learning",
+      "url": "https://github.com/YanjieZe/awesome-humanoid-robot-learning",
+      "description": "A Paper List for Humanoid Robot Learning.",
+      "stars": 2943,
+      "language": "Python",
+      "topics": []
+    },
+    "YuChen-06/awesome-speech-ai": {
+      "full_name": "YuChen-06/awesome-speech-ai",
+      "url": "https://github.com/YuChen-06/awesome-speech-ai",
+      "description": "Curated Speech AI catalog: TTS, ASR, voice cloning and conversion, enhancement, speech LLMs, datasets, and papers. Code, weights, data, and access terms are tracked separately.",
+      "stars": 6,
+      "language": "JavaScript",
+      "topics": [
+        "asr",
+        "awesome",
+        "awesome-list",
+        "speech",
+        "speech-ai",
+        "speech-enhancement",
+        "speech-language-model",
+        "speech-recognition",
+        "text-to-speech",
+        "tts",
+        "voice-cloning"
+      ]
+    },
+    "YuanchenBei/Awesome-Cold-Start-Recommendation": {
+      "full_name": "YuanchenBei/Awesome-Cold-Start-Recommendation",
+      "url": "https://github.com/YuanchenBei/Awesome-Cold-Start-Recommendation",
+      "description": "[Up-to-date] A curated list of resources on cold-start recommendations.",
+      "stars": 293,
+      "language": "Python",
+      "topics": [
+        "cold-start",
+        "cold-start-problem",
+        "graph-learning",
+        "large-language-models",
+        "recommendation",
+        "recommender-system",
+        "user-modeling"
+      ]
+    },
+    "YusufStar/awesome-ai": {
+      "full_name": "YusufStar/awesome-ai",
+      "url": "https://github.com/YusufStar/awesome-ai",
+      "description": "Curated, weekly-updated directory of AI tools, MCP servers, agent skills and open models, with checked copy-paste setup commands. Also an MCP server.",
+      "stars": 9,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "awesome",
+        "awesome-list",
+        "claude-code",
+        "codex",
+        "game-development",
+        "generative-ai",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "open-source-ai"
+      ]
+    },
+    "YuzeHao2023/daily-arxiv-ai4bio": {
+      "full_name": "YuzeHao2023/daily-arxiv-ai4bio",
+      "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4bio",
+      "description": "🎓Automatically Update AI4Bio Papers Daily using Github Actions",
+      "stars": 21,
+      "language": "Python",
+      "topics": [
+        "ai4biology",
+        "ai4science"
+      ]
+    },
+    "YuzeHao2023/daily-arxiv-ai4cheme": {
+      "full_name": "YuzeHao2023/daily-arxiv-ai4cheme",
+      "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
+      "description": "🎓Automatically Update AI4Chemical-Engineering Papers Daily using Github Actions",
+      "stars": 14,
+      "language": "Python",
+      "topics": [
+        "ai4science",
+        "chemical-engineering"
+      ]
+    },
+    "YuzeHao2023/daily-arxiv-ai4economy": {
+      "full_name": "YuzeHao2023/daily-arxiv-ai4economy",
+      "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4economy",
+      "description": "🎓Automatically Update AI4Economy Papers Daily using Github Actions",
+      "stars": 5,
+      "language": "Python",
+      "topics": [
+        "ai4economy",
+        "ai4science"
+      ]
+    },
+    "YuzeHao2023/daily-arxiv-ai4math": {
+      "full_name": "YuzeHao2023/daily-arxiv-ai4math",
+      "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4math",
+      "description": "🎓Automatically Update AI4math Papers Daily using Github Actions",
+      "stars": 15,
+      "language": "Python",
+      "topics": [
+        "ai4math",
+        "ai4science"
+      ]
+    },
+    "ZeroPointRepo/awesome-hermes-skills": {
+      "full_name": "ZeroPointRepo/awesome-hermes-skills",
+      "url": "https://github.com/ZeroPointRepo/awesome-hermes-skills",
+      "description": "Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.",
+      "stars": 742,
+      "language": "",
+      "topics": [
+        "agent-plugins",
+        "agent-skills",
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "hermes",
+        "hermes-agent",
+        "mcp",
+        "nous-research"
+      ]
+    },
+    "Zhang-Ziyong/paper_update": {
+      "full_name": "Zhang-Ziyong/paper_update",
+      "url": "https://github.com/Zhang-Ziyong/paper_update",
+      "description": "",
+      "stars": 6,
+      "language": "Python",
+      "topics": []
+    },
+    "ZhuYingJessica/cv-daily": {
+      "full_name": "ZhuYingJessica/cv-daily",
+      "url": "https://github.com/ZhuYingJessica/cv-daily",
+      "description": "This is an Arxiv paper collection",
+      "stars": 51,
+      "language": "Python",
+      "topics": []
+    },
+    "a2tm7a/Artificial-Intelligence-startups-companies-list": {
+      "full_name": "a2tm7a/Artificial-Intelligence-startups-companies-list",
+      "url": "https://github.com/a2tm7a/Artificial-Intelligence-startups-companies-list",
+      "description": "List of Artificial Intelligence startups companies - projectstartups.com",
+      "stars": 27,
+      "language": "",
+      "topics": []
+    },
+    "aamirmanisa/onenomad": {
+      "full_name": "aamirmanisa/onenomad",
+      "url": "https://github.com/aamirmanisa/onenomad",
+      "description": "One Nomad is a curated directory of the internet's best websites, tools, apps, and brands—organized into 92 categories spanning AI, software, finance, travel, tech, and everyday life.",
+      "stars": 5,
+      "language": "",
+      "topics": []
+    },
+    "abordage/awesome-mcp": {
+      "full_name": "abordage/awesome-mcp",
+      "url": "https://github.com/abordage/awesome-mcp",
+      "description": "Curated list of Model Context Protocol (MCP) servers, clients, and frameworks. Automatically updated daily.",
+      "stars": 38,
+      "language": "",
+      "topics": [
+        "awesome-list",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "mcp-tools",
+        "model-context-protocol"
+      ]
+    },
+    "achiguer8720-sys/telegram-bots-portfolio": {
+      "full_name": "achiguer8720-sys/telegram-bots-portfolio",
+      "url": "https://github.com/achiguer8720-sys/telegram-bots-portfolio",
+      "description": "Telegram Bots Portfolio: Production-Grade Async Bots in Python & TypeScript, Community-Driven and Fe",
+      "stars": 163,
+      "language": "HTML",
+      "topics": [
+        "autotests",
+        "bourse-direct",
+        "deepseek-api",
+        "euronext",
+        "france",
+        "monorepo",
+        "neon-database",
+        "odoo",
+        "odooapps",
+        "odoomodule",
+        "portfolio-tracker",
+        "stock-market",
+        "vercel-serverless"
+      ]
+    },
+    "ai-agriculture-circuits-and-systems/ai_agriculture_news": {
+      "full_name": "ai-agriculture-circuits-and-systems/ai_agriculture_news",
+      "url": "https://github.com/ai-agriculture-circuits-and-systems/ai_agriculture_news",
+      "description": "This project curates a comprehensive collection of research papers examining the relationship between artificial intelligence and sustainability. ",
+      "stars": 19,
+      "language": "Python",
+      "topics": [
+        "agriculture",
+        "news"
+      ]
+    },
+    "ai-boost/awesome-a2a": {
+      "full_name": "ai-boost/awesome-a2a",
+      "url": "https://github.com/ai-boost/awesome-a2a",
+      "description": "Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.",
+      "stars": 727,
+      "language": "",
+      "topics": [
+        "a2a",
+        "a2a-cli",
+        "a2a-mcp",
+        "a2a-protocol",
+        "a2a-server",
+        "agent",
+        "agent2agent",
+        "mcp"
+      ]
+    },
+    "ai-boost/awesome-prompts": {
+      "full_name": "ai-boost/awesome-prompts",
+      "url": "https://github.com/ai-boost/awesome-prompts",
+      "description": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
+      "stars": 9542,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "awesome",
+        "awesome-list",
+        "chatgpt",
+        "context-engineering",
+        "llm",
+        "papers",
+        "prompt",
+        "prompt-engineering"
+      ]
+    },
+    "ailia-ai/ailia-models": {
+      "full_name": "ailia-ai/ailia-models",
+      "url": "https://github.com/ailia-ai/ailia-models",
+      "description": "The collection of pre-trained, state-of-the-art AI models for ailia SDK",
+      "stars": 2407,
+      "language": "Python",
+      "topics": [
+        "action-recognition",
+        "anomaly-detection",
+        "audio-processing",
+        "background-removal",
+        "crowd-counting",
+        "deep-learning",
+        "embeddings",
+        "face-detection",
+        "face-recognition",
+        "fashion-ai",
+        "gan",
+        "hand-detection",
+        "image-classification",
+        "image-segmentation",
+        "llm",
+        "neural-network",
+        "object-detection",
+        "object-recognition",
+        "object-tracking",
+        "pose-estimation"
+      ]
+    },
+    "aitoollist/awesome-ai-tool-list": {
+      "full_name": "aitoollist/awesome-ai-tool-list",
+      "url": "https://github.com/aitoollist/awesome-ai-tool-list",
+      "description": "An awesome directory of AI tools. The list here is the data source for the searchable web directory @ https://www.aitoollist.org . Discover tools to supercharge your AI journey. Star this repo and join the AI revolution!",
+      "stars": 25,
+      "language": "",
+      "topics": [
+        "ai",
+        "ai-directory-list",
+        "ai-tools",
+        "ai-tools-directory",
+        "ai-tools-list",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-ai",
+        "awesome-ai-directory",
+        "awesome-ai-tools",
+        "awesome-list",
+        "awesome-lists",
+        "generative-ai",
+        "list",
+        "text-to-image"
+      ]
+    },
+    "aliammari1/awesome-ai-tools": {
+      "full_name": "aliammari1/awesome-ai-tools",
+      "url": "https://github.com/aliammari1/awesome-ai-tools",
+      "description": "Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as JSON or CSV.",
+      "stars": 126,
+      "language": "Astro",
+      "topics": [
+        "ai-agents",
+        "ai-directory",
+        "ai-tools",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-list",
+        "cc0",
+        "curated-list",
+        "developer-tools",
+        "generative-ai",
+        "image-generation",
+        "llm",
+        "open-data",
+        "productivity"
+      ]
+    },
+    "amani-td/World-models": {
+      "full_name": "amani-td/World-models",
+      "url": "https://github.com/amani-td/World-models",
+      "description": "",
+      "stars": 5,
+      "language": "",
+      "topics": []
+    },
+    "amitshekhariitbhu/ai-engineering-interview-questions": {
+      "full_name": "amitshekhariitbhu/ai-engineering-interview-questions",
+      "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions",
+      "description": "Your Cheat Sheet for AI Engineering Interview – Questions and Answers.",
+      "stars": 3990,
+      "language": "Markdown",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "fine-tuning",
+        "interview",
+        "interview-preparation",
+        "interview-questions",
+        "llm",
+        "llm-inference",
+        "mcp",
+        "quantization",
+        "questions-and-answers",
+        "rag"
+      ]
+    },
+    "anbeime/skill": {
+      "full_name": "anbeime/skill",
+      "url": "https://github.com/anbeime/skill",
+      "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
+      "stars": 10766,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-skills",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh-plugin",
+        "finance-skill",
+        "gemini-skills",
+        "hermes-skill",
+        "office-skill",
+        "openclaw-skills",
+        "opencode",
+        "skill",
+        "skill-md",
+        "skills"
+      ]
+    },
+    "aniket-work/data-for-ai": {
+      "full_name": "aniket-work/data-for-ai",
+      "url": "https://github.com/aniket-work/data-for-ai",
+      "description": "Hands-on tutorials on the data that powers AI: Microsoft Fabric, ontologies, semantic layers and context for AI agents.",
+      "stars": 8,
+      "language": "HTML",
+      "topics": [
+        "ai-agents",
+        "data-for-ai",
+        "knowledge-graph",
+        "kql",
+        "microsoft-fabric",
+        "ontology",
+        "semantic-layer",
+        "tutorials"
+      ]
+    },
+    "anomixer/openclaw-news": {
+      "full_name": "anomixer/openclaw-news",
+      "url": "https://github.com/anomixer/openclaw-news",
+      "description": "OpenClaw Daily RSS News (with Ollama Quick Setup Guide) | 每日RSS新聞兼快速安裝指南",
+      "stars": 41,
+      "language": "JavaScript",
+      "topics": [
+        "clawdbot",
+        "install-guide",
+        "moltbot",
+        "molty",
+        "ollama",
+        "openclaw",
+        "windows",
+        "wsl2"
+      ]
+    },
+    "aplyr/Summer2027-Internships": {
+      "full_name": "aplyr/Summer2027-Internships",
+      "url": "https://github.com/aplyr/Summer2027-Internships",
+      "description": "Summer 2027 tech internships in the U.S., re-checked daily. Pay, visa sponsorship and new roles at a glance.",
+      "stars": 6,
+      "language": "JavaScript",
+      "topics": [
+        "career",
+        "h1b",
+        "internships",
+        "jobs",
+        "new-grad",
+        "software-engineering",
+        "summer-2027"
+      ]
+    },
+    "areal-project/AReaL": {
+      "full_name": "areal-project/AReaL",
+      "url": "https://github.com/areal-project/AReaL",
+      "description": "The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible.",
+      "stars": 5989,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "llm",
+        "llm-agent",
+        "llm-reasoning",
+        "machine-learning-systems",
+        "mlsys",
+        "reinforcement-learning",
+        "rl"
+      ]
+    },
+    "arxivsub/arXivSub_daily_arxiv": {
+      "full_name": "arxivsub/arXivSub_daily_arxiv",
+      "url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+      "description": "Daily arXiv AI summarization powered by arXivSub",
+      "stars": 5,
+      "language": "",
+      "topics": []
+    },
+    "ashishpatel26/500-AI-Agents-Projects": {
+      "full_name": "ashishpatel26/500-AI-Agents-Projects",
+      "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+      "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
+      "stars": 41475,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "genai"
+      ]
+    },
+    "ashishpatel26/Computer-Vision-Industry-Use-Cases": {
+      "full_name": "ashishpatel26/Computer-Vision-Industry-Use-Cases",
+      "url": "https://github.com/ashishpatel26/Computer-Vision-Industry-Use-Cases",
+      "description": "Computer Vision Industry Use Cases",
+      "stars": 81,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "ashishtiwari03/work-in-germany": {
+      "full_name": "ashishtiwari03/work-in-germany",
+      "url": "https://github.com/ashishtiwari03/work-in-germany",
+      "description": "Automated job board for Germany — tech, Werkstudent, Ausbildung, and entry-level roles, updated every 6 hours",
+      "stars": 46,
+      "language": "Python",
+      "topics": [
+        "ausbildung",
+        "auto",
+        "automation",
+        "germany",
+        "github-action",
+        "job-board",
+        "job-search",
+        "jobs",
+        "python",
+        "visa-sponsorship",
+        "werkstudent"
+      ]
+    },
+    "avikds/Kaggle-Notebooks-Avik": {
+      "full_name": "avikds/Kaggle-Notebooks-Avik",
+      "url": "https://github.com/avikds/Kaggle-Notebooks-Avik",
+      "description": "A collection of all my Kaggle notebooks, featuring competition solutions, hackathon writeups & end-to-end dataset analyses across Physics, Machine Learning, and Deep Learning.",
+      "stars": 14,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "computer-vision",
+        "data-science",
+        "data-storytelling",
+        "deep-learning",
+        "exploratory-data-analysis",
+        "feature-engineering",
+        "hackathons",
+        "kaggle",
+        "kaggle-challenge",
+        "kaggle-competition",
+        "kaggle-notebook",
+        "machine-learning",
+        "neural-networks",
+        "nlp",
+        "python",
+        "research",
+        "research-notebooks",
+        "time-series-analysis"
+      ]
+    },
+    "awemorris/zedBSD": {
+      "full_name": "awemorris/zedBSD",
+      "url": "https://github.com/awemorris/zedBSD",
+      "description": "Re-implemented UNIX-like kernel \"zedBSD\" and touch-oriented Wayland desktop \"Keiland\"",
+      "stars": 56,
+      "language": "C",
+      "topics": []
+    },
+    "awesome-selfhosted/awesome-selfhosted": {
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "stars": 349696,
+      "language": "",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy",
+        "self-hosted",
+        "selfhosted"
+      ]
+    },
+    "awesomedata/awesome-public-datasets": {
+      "full_name": "awesomedata/awesome-public-datasets",
+      "url": "https://github.com/awesomedata/awesome-public-datasets",
+      "description": "A topic-centric list of HQ open datasets.",
+      "stars": 81188,
+      "language": "",
+      "topics": [
+        "aaron-swartz",
+        "awesome-public-datasets",
+        "datasets",
+        "opendata"
+      ]
+    },
+    "azarrstore/konten-kilat-ai": {
+      "full_name": "azarrstore/konten-kilat-ai",
+      "url": "https://github.com/azarrstore/konten-kilat-ai",
+      "description": "Konten Kilat AI adalah sebuah aplikasi web yang dirancang untuk memberdayakan Usaha Mikro, Kecil, dan Menengah (UMKM) di Indonesia dengan kekuatan AI generatif. Cukup dengan mengunggah foto produk, pemilik usaha bisa mendapatkan beberapa pilihan caption pemasaran profesional dalam hitungan detik.",
+      "stars": 6,
+      "language": "TypeScript",
+      "topics": [
+        "ai-generative-hackathon",
+        "content-generation",
+        "gemini-api",
+        "hackathon-project",
+        "image-to-text",
+        "indonesia",
+        "marketing",
+        "react",
+        "typescript",
+        "umkm-tools"
+      ]
+    },
+    "bahattinyunus/bahattinyunus": {
+      "full_name": "bahattinyunus/bahattinyunus",
+      "url": "https://github.com/bahattinyunus/bahattinyunus",
+      "description": "AI Engineer & Aspiring Systems Architect | Specialized in Autonomous Systems, Cybersecurity & Defense Tech. Building the future of scalable and secure intelligent ecosystems.",
+      "stars": 61,
+      "language": "Python",
+      "topics": [
+        "defense-tech-cyber-ops-ai-systems"
+      ]
+    },
+    "benjaminzwhite/reasoning-models": {
+      "full_name": "benjaminzwhite/reasoning-models",
+      "url": "https://github.com/benjaminzwhite/reasoning-models",
+      "description": "Experiments with reasoning models, training techniques, papers",
+      "stars": 30,
+      "language": "",
+      "topics": [
+        "benchmarks",
+        "cot",
+        "deepseek",
+        "deepseek-r1",
+        "llm",
+        "models",
+        "o1",
+        "papers",
+        "reasoning",
+        "reinforcement-learning",
+        "research",
+        "rl"
+      ]
+    },
+    "best-of-ai/best-of-ai": {
+      "full_name": "best-of-ai/best-of-ai",
+      "url": "https://github.com/best-of-ai/best-of-ai",
+      "description": "A curated list of best ai tools",
+      "stars": 846,
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "ai-chatbot",
+        "ai-engineering",
+        "ai-tools",
+        "ai-tools-directory",
+        "awesome",
+        "awesome-ai",
+        "awesome-ai-agents",
+        "awesome-ai-tools",
+        "awesome-list",
+        "awesome-skills",
+        "best-ai-tools",
+        "best-of-ai",
+        "bestofai",
+        "free-ai-tools",
+        "top-ai-tools"
+      ]
+    },
+    "bikramtuladhar/awesome-list": {
+      "full_name": "bikramtuladhar/awesome-list",
+      "url": "https://github.com/bikramtuladhar/awesome-list",
+      "description": "",
+      "stars": 12,
+      "language": "HTML",
+      "topics": []
+    },
+    "buttercannfly/awesome-mcp-servers": {
+      "full_name": "buttercannfly/awesome-mcp-servers",
+      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
+      "description": "Live-verified, dead-link-free directory of MCP servers, remote endpoints & clients — weekly star velocity, copy-paste configs, searchable web UI, RSS & free Remote MCP.",
+      "stars": 5,
+      "language": "JavaScript",
+      "topics": [
+        "agent-tools",
+        "ai-agents",
+        "ai-first",
+        "auto-merge",
+        "awesome",
+        "awesome-list",
+        "claude",
+        "llm",
+        "mcp",
+        "mcp-servers",
+        "model-context-protocol"
+      ]
+    },
+    "ccamel/awesome-ccamel": {
+      "full_name": "ccamel/awesome-ccamel",
+      "url": "https://github.com/ccamel/awesome-ccamel",
+      "description": "🔖 A collection of awesome things for me, myself and I.",
+      "stars": 29,
+      "language": "",
+      "topics": [
+        "awesome",
+        "myself"
+      ]
+    },
+    "celestiaorg/awesome-celestia": {
+      "full_name": "celestiaorg/awesome-celestia",
+      "url": "https://github.com/celestiaorg/awesome-celestia",
+      "description": "An Awesome List of Celestia Resources",
+      "stars": 45,
+      "language": "",
+      "topics": []
+    },
+    "chang-xinhai/Awesome-Robot-Data-Engine": {
+      "full_name": "chang-xinhai/Awesome-Robot-Data-Engine",
+      "url": "https://github.com/chang-xinhai/Awesome-Robot-Data-Engine",
+      "description": "Curated papers, datasets, systems, and benchmarks for robot data engines across robot-centric, UMI, human/egocentric, and simulation data.",
+      "stars": 11,
+      "language": "TypeScript",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cross-embodiment",
+        "data-curation",
+        "data-engine",
+        "datasets",
+        "egocentric-vision",
+        "embodied-ai",
+        "human-robot-interaction",
+        "humanoid-robotics",
+        "imitation-learning",
+        "robot-datasets",
+        "robot-learning",
+        "robot-manipulation",
+        "robotics",
+        "simulation",
+        "synthetic-data",
+        "teleoperation",
+        "umi",
+        "vla"
+      ]
+    },
+    "cherywsu/geo-site-audit-bygemini": {
+      "full_name": "cherywsu/geo-site-audit-bygemini",
+      "url": "https://github.com/cherywsu/geo-site-audit-bygemini",
+      "description": "Evidence-based GEO (Generative Engine Optimization) site audit skill & rubric built for Google Gemini. ",
+      "stars": 10,
+      "language": "",
+      "topics": [
+        "ai-search",
+        "ai-search-algorithms",
+        "ai-search-engine",
+        "ai-search-monitoring",
+        "ai-search-optimization",
+        "ai-search-visibility",
+        "gemini-skill",
+        "generative-engine-marketing",
+        "generative-engine-optimisation",
+        "generative-engine-optimization",
+        "generative-engine-optimization-tool",
+        "generative-engine-optimization-tools",
+        "geo",
+        "google-gemini",
+        "llm",
+        "llm-tools",
+        "seo",
+        "seo-optimization",
+        "seo-tools"
+      ]
+    },
+    "christophhagen/averaging-quaternions": {
+      "full_name": "christophhagen/averaging-quaternions",
+      "url": "https://github.com/christophhagen/averaging-quaternions",
+      "description": "Python function for correct averaging of multiple quaternions",
+      "stars": 94,
+      "language": "Python",
+      "topics": []
+    },
+    "cnlinxi/LLM-paper-daily": {
+      "full_name": "cnlinxi/LLM-paper-daily",
+      "url": "https://github.com/cnlinxi/LLM-paper-daily",
+      "description": "Automatically Update LLM Papers Daily using Github Actions. Ref: https://github.com/Vincentqyw/cv-arxiv-daily",
+      "stars": 11,
+      "language": "Python",
+      "topics": []
+    },
+    "cold-young/robotics_paper_daily": {
+      "full_name": "cold-young/robotics_paper_daily",
+      "url": "https://github.com/cold-young/robotics_paper_daily",
+      "description": "Dexterous Manipulation (Customized version of \"jiangranlv/robotics_arXiv_daily\")",
+      "stars": 14,
+      "language": "Python",
+      "topics": []
+    },
+    "cookllm/AI-PhD-Internships-2027": {
+      "full_name": "cookllm/AI-PhD-Internships-2027",
+      "url": "https://github.com/cookllm/AI-PhD-Internships-2027",
+      "description": "AI and ML research internships that require or prefer a PhD, for Summer 2027 and off-cycle terms. Updated daily from company career pages, with direct apply links.",
+      "stars": 17,
+      "language": "",
+      "topics": [
+        "2027-internships",
+        "ai-internships",
+        "ai-research",
+        "artificial-intelligence",
+        "deep-learning",
+        "internship",
+        "internships",
+        "job-board",
+        "jobs",
+        "llm",
+        "machine-learning",
+        "ml-internships",
+        "phd",
+        "phd-internships",
+        "phd-students",
+        "research-internship",
+        "research-scientist",
+        "summer-2027"
+      ]
+    },
+    "criticic/InterIIT-TechMeet-Problem-Statements": {
+      "full_name": "criticic/InterIIT-TechMeet-Problem-Statements",
+      "url": "https://github.com/criticic/InterIIT-TechMeet-Problem-Statements",
+      "description": "",
+      "stars": 17,
+      "language": "HTML",
+      "topics": []
+    },
+    "cssmagic/Awesome-AI": {
+      "full_name": "cssmagic/Awesome-AI",
+      "url": "https://github.com/cssmagic/Awesome-AI",
+      "description": "A curated list of AI models, tools, and learning resources for coding, creative work, and more. | 收集分享 AI 大型语言模型 (LLM)、AI 编程、AI 绘画等领域的常用资料，探索人工智能的应用与开发。",
+      "stars": 329,
+      "language": "",
+      "topics": [
+        "chatgpt",
+        "github-copilot",
+        "gpts",
+        "llm"
+      ]
+    },
+    "cuihuan/awesome-ai-gateway": {
+      "full_name": "cuihuan/awesome-ai-gateway",
+      "url": "https://github.com/cuihuan/awesome-ai-gateway",
+      "description": "⚡ Awesome AI Gateway — pick an AI gateway from 280+ (LiteLLM, OpenRouter, Portkey, Kong, Higress, new-api, Bifrost) by cost, security & compliance, learn how they work from a 9-chapter handbook, test them with open tools, and verify every number yourself. Reproducible benchmarks, bilingual, refreshed daily.",
+      "stars": 173,
+      "language": "Python",
+      "topics": [
+        "ai-gateway",
+        "ai-infrastructure",
+        "ai-tools",
+        "anthropic",
+        "api-gateway",
+        "awesome",
+        "awesome-list",
+        "benchmark",
+        "cost-optimization",
+        "deepseek",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llm-proxy",
+        "llm-router",
+        "llmops",
+        "mcp",
+        "openai",
+        "openrouter",
+        "self-hosted"
+      ]
+    },
+    "daftAI2026/awesome-jev": {
+      "full_name": "daftAI2026/awesome-jev",
+      "url": "https://github.com/daftAI2026/awesome-jev",
+      "description": "Curated TypeSafe Jev / System One GitHub projects, open-source alternatives, and Jev news",
+      "stars": 15,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "awesome-list",
+        "directory",
+        "jev",
+        "open-source-alternatives",
+        "system-one",
+        "typed-decisions",
+        "typesafe-ai"
+      ]
+    },
+    "datawhalechina/easy-vibe": {
+      "full_name": "datawhalechina/easy-vibe",
+      "url": "https://github.com/datawhalechina/easy-vibe",
+      "description": "💻  Vibe Coding 101｜Your First Course For AI Product Builders.",
+      "stars": 20738,
+      "language": "JavaScript",
+      "topics": [
+        "agent",
+        "ai",
+        "coding",
+        "course",
+        "deepseek",
+        "gemini",
+        "genai",
+        "gpt",
+        "llm",
+        "low-code",
+        "mcp",
+        "nextjs",
+        "no-code",
+        "openai",
+        "programming",
+        "tutorial",
+        "vibe-coding",
+        "vibecoding",
+        "vscode",
+        "workflow"
+      ]
+    },
+    "davidhong12025-stack/awesome-opensource-ai": {
+      "full_name": "davidhong12025-stack/awesome-opensource-ai",
+      "url": "https://github.com/davidhong12025-stack/awesome-opensource-ai",
+      "description": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
+      "stars": 5,
+      "language": "",
+      "topics": []
+    },
+    "dhkim-furiosa/daily-ai-robotics-papers": {
+      "full_name": "dhkim-furiosa/daily-ai-robotics-papers",
+      "url": "https://github.com/dhkim-furiosa/daily-ai-robotics-papers",
+      "description": "Daily AI/Robotics paper briefings (VLA, World Model, Physical AI)",
+      "stars": 24,
+      "language": "Python",
+      "topics": []
+    },
+    "digoal/blog": {
+      "full_name": "digoal/blog",
+      "url": "https://github.com/digoal/blog",
+      "description": "AI,Opensource,Database,Business,Finance,Minds. git clone --depth 1 https://github.com/digoal/blog",
+      "stars": 8628,
+      "language": "HTML",
+      "topics": [
+        "database",
+        "enterprisedb",
+        "gpdb",
+        "greenplum",
+        "hawq",
+        "mongodb",
+        "mysql",
+        "oracle",
+        "pg",
+        "pgsql",
+        "postgres",
+        "postgresql"
+      ]
+    },
+    "douglasmun/Douglas-Guidebook": {
+      "full_name": "douglasmun/Douglas-Guidebook",
+      "url": "https://github.com/douglasmun/Douglas-Guidebook",
+      "description": "Douglas Mun's Technical Guidebooks ",
+      "stars": 32,
+      "language": "HTML",
+      "topics": []
+    },
+    "dreamworkhq/Open-Tech-Internships-2027": {
+      "full_name": "dreamworkhq/Open-Tech-Internships-2027",
+      "url": "https://github.com/dreamworkhq/Open-Tech-Internships-2027",
+      "description": "Verified-open US tech internships linked directly to company career pages, updated daily.",
+      "stars": 14,
+      "language": "",
+      "topics": [
+        "careers",
+        "computer-science",
+        "hiring",
+        "internship",
+        "internships",
+        "internships-2027",
+        "job-search",
+        "jobboard",
+        "jobs",
+        "software-engineering",
+        "students",
+        "summer-2027",
+        "summer-internship",
+        "swe-internships",
+        "tech-jobs",
+        "university"
+      ]
+    },
+    "dreamworkhq/Tech-Internships-2027": {
+      "full_name": "dreamworkhq/Tech-Internships-2027",
+      "url": "https://github.com/dreamworkhq/Tech-Internships-2027",
+      "description": "2026–2027 tech internships in the US, updated daily. Software engineering, data science, security, product, and design intern roles.",
+      "stars": 167,
+      "language": "",
+      "topics": [
+        "careers",
+        "computer-science",
+        "hiring",
+        "internship",
+        "internships",
+        "internships-2027",
+        "job-search",
+        "jobboard",
+        "jobs",
+        "software-engineering",
+        "students",
+        "summer-2027",
+        "summer-internship",
+        "swe-internships",
+        "tech-jobs",
+        "university"
+      ]
+    },
+    "eater2/ai_agents_api_library": {
+      "full_name": "eater2/ai_agents_api_library",
+      "url": "https://github.com/eater2/ai_agents_api_library",
+      "description": "Verified catalog of 300+ APIs and MCP servers with opinions and statistics so that AI agents can call after a one-time API key/OAuth setup. JSON, llms.txt and an MCP server for agents.",
+      "stars": 33,
+      "language": "Python",
+      "topics": [
+        "agent-tools",
+        "ai-agents",
+        "api-catalog",
+        "api-directory",
+        "function-calling",
+        "llm-tools",
+        "llms-txt",
+        "mcp",
+        "mcp-server",
+        "mcp-servers",
+        "model-context-protocol",
+        "opinions",
+        "tool-calling"
+      ]
+    },
+    "eg4000/SKU110K_CVPR19": {
+      "full_name": "eg4000/SKU110K_CVPR19",
+      "url": "https://github.com/eg4000/SKU110K_CVPR19",
+      "description": "",
+      "stars": 858,
+      "language": "Python",
+      "topics": []
+    },
+    "eisber/lox-cli": {
+      "full_name": "eisber/lox-cli",
+      "url": "https://github.com/eisber/lox-cli",
+      "description": "AI agent tooling for Loxone Miniserver — natural language → config-as-code → deploy",
+      "stars": 61,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "cli",
+        "config-as-code",
+        "copilot",
+        "home-automation",
+        "loxone",
+        "rust",
+        "smarthome"
+      ]
+    },
+    "empathy87/nn-grocery-shelves": {
+      "full_name": "empathy87/nn-grocery-shelves",
+      "url": "https://github.com/empathy87/nn-grocery-shelves",
+      "description": "Recognition of product positions on shelf images using neural networks",
+      "stars": 107,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "erbanku/awesome": {
+      "full_name": "erbanku/awesome",
+      "url": "https://github.com/erbanku/awesome",
+      "description": "🌟 My Awesome Repositories List. Automatically updates by GitHub Actions on UTC 00:00 & 16:00",
+      "stars": 86,
+      "language": "",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "awesome-stars"
+      ]
+    },
+    "ernie55ernie/awesome-quant": {
+      "full_name": "ernie55ernie/awesome-quant",
+      "url": "https://github.com/ernie55ernie/awesome-quant",
+      "description": "Awesome list of quantitative research, systematic trading, market microstructure, and ML-for-trading resources.",
+      "stars": 52,
+      "language": "Python",
+      "topics": []
+    },
+    "eudk/awesome-ai-tools": {
+      "full_name": "eudk/awesome-ai-tools",
+      "url": "https://github.com/eudk/awesome-ai-tools",
+      "description": "A curated list of 800+ AI tools, models and learning resources in 19 categories: assistants, coding agents, image, video and audio generation, local AI and more.",
+      "stars": 630,
+      "language": "",
+      "topics": [
+        "ai",
+        "ai-research",
+        "chatgpt",
+        "claude-ai",
+        "claude-code",
+        "codex",
+        "datascience",
+        "deepseek",
+        "generative-ai",
+        "learning-ai",
+        "llm",
+        "machinelearning",
+        "midjourney",
+        "ml",
+        "openai",
+        "prompt-engineering",
+        "qwen",
+        "seedance",
+        "sora"
+      ]
+    },
+    "eugeneyan/applied-ml": {
+      "full_name": "eugeneyan/applied-ml",
+      "url": "https://github.com/eugeneyan/applied-ml",
+      "description": "📚 Papers & tech blogs by companies sharing their work on data science & machine learning in production.",
+      "stars": 31099,
+      "language": "",
+      "topics": [
+        "applied-data-science",
+        "applied-machine-learning",
+        "computer-vision",
+        "data-discovery",
+        "data-engineering",
+        "data-quality",
+        "data-science",
+        "deep-learning",
+        "machine-learning",
+        "natural-language-processing",
+        "production",
+        "recsys",
+        "reinforcement-learning",
+        "search"
+      ]
+    },
+    "farion1231/cc-switch": {
+      "full_name": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "stars": 164031,
+      "language": "Rust",
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "grok",
+        "grokbuild",
+        "hermes",
+        "kimi-code",
+        "mcp",
+        "open-source",
+        "opencode",
+        "pi",
+        "provider-management",
+        "rust",
+        "skills",
+        "skills-management",
+        "tauri",
+        "wsl-support"
+      ]
+    },
+    "fire17/awesome-stars": {
+      "full_name": "fire17/awesome-stars",
+      "url": "https://github.com/fire17/awesome-stars",
+      "description": "Curated List of all my starred repos on github",
+      "stars": 5,
+      "language": "",
+      "topics": []
+    },
+    "frangelbarrera/Artificial-Intelligence-Universe": {
+      "full_name": "frangelbarrera/Artificial-Intelligence-Universe",
+      "url": "https://github.com/frangelbarrera/Artificial-Intelligence-Universe",
+      "description": "Curated directory of AI tools, agents, LLMs, MCP servers, and learning resources for developers, researchers, and builders.",
+      "stars": 44,
+      "language": "",
+      "topics": [
+        "ai-agents-automation",
+        "ai-coding-assistant",
+        "ai-directories",
+        "ai-models-api",
+        "ai-resources",
+        "ai-tools-directory",
+        "artificial-intelligence-algorithms",
+        "awesome-ai",
+        "awesome-list",
+        "deep-learning-algorithms",
+        "developer-tools",
+        "generative-ai",
+        "large-language-models",
+        "learning-resources",
+        "llm",
+        "machine-learning-algorithms",
+        "mcp",
+        "model-context-protocol",
+        "open-source",
+        "productivity-tools"
+      ]
+    },
+    "fsiaonma/elpis-lens": {
+      "full_name": "fsiaonma/elpis-lens",
+      "url": "https://github.com/fsiaonma/elpis-lens",
+      "description": "",
+      "stars": 31,
+      "language": "TypeScript",
+      "topics": []
+    },
+    "futakw/Awesome-Physical-AI-Safety": {
+      "full_name": "futakw/Awesome-Physical-AI-Safety",
+      "url": "https://github.com/futakw/Awesome-Physical-AI-Safety",
+      "description": "An LLM-assisted bibliography of safety, security, robustness, ethical and societal risks, and trustworthy deployment across VLA, robots, autonomous systems, and embodied agents.",
+      "stars": 13,
+      "language": "Python",
+      "topics": [
+        "adversarial-robustness",
+        "ai-safety",
+        "autonomous-systems",
+        "awesome-list",
+        "embodied-agent",
+        "embodied-ai",
+        "human-robot-interaction",
+        "jailbreak",
+        "llm-safety",
+        "physical-ai",
+        "responsible-ai",
+        "robot-safety",
+        "robotics",
+        "robotics-security",
+        "survey",
+        "trustworthy-ai",
+        "vision-language-action",
+        "vla"
+      ]
+    },
+    "future-agi/futureagi-sdk": {
+      "full_name": "future-agi/futureagi-sdk",
+      "url": "https://github.com/future-agi/futureagi-sdk",
+      "description": "Production-grade AI evaluation, prompt management & observability SDK. Automated evaluations with sub-100ms guardrails. No human-in-the-loop required. Python + TypeScript.",
+      "stars": 55,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "annotations",
+        "dataset",
+        "development",
+        "evaluation",
+        "knowledge-base",
+        "machine-learning",
+        "mlops",
+        "prompt-engineering"
+      ]
+    },
+    "future-agi/omega": {
+      "full_name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stars": 5622,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ]
+    },
+    "garylab/MakeMoneyWithAI": {
+      "full_name": "garylab/MakeMoneyWithAI",
+      "url": "https://github.com/garylab/MakeMoneyWithAI",
+      "description": "A list of open-source AI projects you can use to generate income easily.",
+      "stars": 1380,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "deepfake",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "nlp",
+        "ocr",
+        "open-source",
+        "open-source-ai",
+        "passive-income"
+      ]
+    },
+    "google-gemini/gemini-live-api-examples": {
+      "full_name": "google-gemini/gemini-live-api-examples",
+      "url": "https://github.com/google-gemini/gemini-live-api-examples",
+      "description": "Gemini Live provides multimodal realtime agent capabilities. Build voice agents that can process vision and text in realtime.",
+      "stars": 628,
+      "language": "JavaScript",
+      "topics": []
+    },
+    "google/three-live": {
+      "full_name": "google/three-live",
+      "url": "https://github.com/google/three-live",
+      "description": "Sandboxed Three.js for AI, mobile, and CAD: MCP tools, parametric domain kits, and on-device native compilation to Filament, RealityKit, GLB, and USDZ.",
+      "stars": 654,
+      "language": "TypeScript",
+      "topics": [
+        "android-xr",
+        "cad",
+        "csg",
+        "gltf",
+        "mcp",
+        "react-three-fiber",
+        "sandbox",
+        "spatial-computing",
+        "threejs",
+        "usdz",
+        "visionos"
+      ]
+    },
+    "gulvarol/grocerydataset": {
+      "full_name": "gulvarol/grocerydataset",
+      "url": "https://github.com/gulvarol/grocerydataset",
+      "description": "Toward Retail Product Recognition on Grocery Shelves, 2014",
+      "stars": 130,
+      "language": "",
+      "topics": []
+    },
+    "guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising": {
+      "full_name": "guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising",
+      "url": "https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising",
+      "description": "Awesome Deep Learning papers for industrial Search, Recommendation and Advertisement. They focus on Embedding, Matching, Pre-Ranking, Ranking, Post Ranking, Relevance, LLM and RL. Please cite our paper \"Deep Learning to Rank in Industrial Search Engines, Recommender Systems, and Online Advertising - An Overview and New Perspectives\" (TOIS 2026).",
+      "stars": 2645,
+      "language": "Python",
+      "topics": [
+        "advertising",
+        "ctr",
+        "cvr",
+        "deep-learning",
+        "recommender-system",
+        "reinforcement-learning",
+        "search",
+        "search-engine"
+      ]
+    },
+    "hackthacker-sec/awesome-ai-system-design": {
+      "full_name": "hackthacker-sec/awesome-ai-system-design",
+      "url": "https://github.com/hackthacker-sec/awesome-ai-system-design",
+      "description": "800+ real-world ML & LLM system design case studies from 150+ companies Google, Meta, Netflix, Uber, Airbnb & more. Production AI, not theory.",
+      "stars": 15,
+      "language": "",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artificial-intelligence",
+        "awesome-lists",
+        "case-studies",
+        "computer-vision",
+        "deep-learning",
+        "generative-ai",
+        "interview-preparation",
+        "large-language-models",
+        "llm",
+        "machine-learning",
+        "mlops",
+        "nlp",
+        "production-ml",
+        "rag",
+        "recommendation-systems",
+        "system-design"
+      ]
+    },
+    "handbook-academy/engineering-handbook": {
+      "full_name": "handbook-academy/engineering-handbook",
+      "url": "https://github.com/handbook-academy/engineering-handbook",
+      "description": "Open-source High-Level System Design, DSA, and AI Engineering handbooks. CC BY-SA 4.0, Free Forever.",
+      "stars": 1002,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-engineering",
+        "algorithms",
+        "architecture",
+        "data-structures",
+        "hld",
+        "interview-preparation",
+        "llm",
+        "rag",
+        "system-design"
+      ]
+    },
+    "hanishrao/collective-ai-tools": {
+      "full_name": "hanishrao/collective-ai-tools",
+      "url": "https://github.com/hanishrao/collective-ai-tools",
+      "description": "Search across curated tools, MCP servers, prompts, skills, and trending repos, one query, every corner of the ecosystem.",
+      "stars": 277,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "aitools",
+        "awesome",
+        "awesome-ai",
+        "awesome-list",
+        "awesome-lists",
+        "contributions-welcome",
+        "easywithai",
+        "first-contributions",
+        "first-timers-friendly",
+        "hacktoberfest",
+        "hacktoberfest2026",
+        "open-source",
+        "opensource",
+        "thereisanaiforthat",
+        "typescript"
+      ]
+    },
+    "hashgraph-online/awesome-ai-plugins": {
+      "full_name": "hashgraph-online/awesome-ai-plugins",
+      "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+      "description": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
+      "stars": 1329,
+      "language": "Python",
+      "topics": [
+        "ai-assistant",
+        "ai-plugin",
+        "awesome",
+        "awesome-list",
+        "best-ai-plugins",
+        "best-antigravity-plugins",
+        "best-claude-plugins",
+        "best-codex-plugins",
+        "best-dsh-plugins",
+        "best-grok-plugins",
+        "best-kimi-plugins",
+        "best-opencode-plugins",
+        "best-zcode-plugins",
+        "chatgpt",
+        "claude-code",
+        "codex",
+        "extensions",
+        "grok",
+        "mcp",
+        "skills"
+      ]
+    },
+    "hashgraph-online/awesome-codex-plugins": {
+      "full_name": "hashgraph-online/awesome-codex-plugins",
+      "url": "https://github.com/hashgraph-online/awesome-codex-plugins",
+      "description": "A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace.  See live plugins at: https://hol.org/plugins/best-codex-plugins",
+      "stars": 1765,
+      "language": "Python",
+      "topics": [
+        "ai-coding",
+        "awesome",
+        "awesome-list",
+        "best-ai-plugins",
+        "best-chatgpt-plugins",
+        "best-codex-plugins",
+        "best-openai-plugins",
+        "chatgpt",
+        "chatgpt-plugins",
+        "codex",
+        "codex-marketplace",
+        "codex-plugins",
+        "codex-skill",
+        "codex-skills",
+        "marketplace",
+        "openai"
+      ]
+    },
+    "hiyouga/LlamaFactory": {
+      "full_name": "hiyouga/LlamaFactory",
+      "url": "https://github.com/hiyouga/LlamaFactory",
+      "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+      "stars": 76709,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "gpt",
+        "instruction-tuning",
+        "large-language-models",
+        "llama",
+        "llama3",
+        "llm",
+        "lora",
+        "moe",
+        "nlp",
+        "peft",
+        "qlora",
+        "quantization",
+        "qwen",
+        "rlhf",
+        "transformers"
+      ]
+    },
+    "hogeheer499-commits/strix-halo-guide": {
+      "full_name": "hogeheer499-commits/strix-halo-guide",
+      "url": "https://github.com/hogeheer499-commits/strix-halo-guide",
+      "description": "Evidence-backed AMD Strix Halo (Ryzen AI Max+ 395) local-AI guide: tested Qwen4 setups on the Radeon GPU and on the NPU, MTP speculative decoding, Ollama and llama.cpp recipes, Vulkan and ROCm benchmarks, large GGUFs, raw logs and cross-OEM results.",
+      "stars": 390,
+      "language": "Python",
+      "topics": [
+        "amd",
+        "beelink",
+        "benchmark",
+        "framework-desktop",
+        "gfx1151",
+        "gguf",
+        "llama-cpp",
+        "local-ai",
+        "local-llm",
+        "mini-pc",
+        "npu",
+        "ollama",
+        "qwen3",
+        "qwen4",
+        "radeon-8060s",
+        "rocm",
+        "ryzen-ai-max",
+        "ryzen-ai-max-395",
+        "strix-halo",
+        "vulkan"
+      ]
+    },
+    "hyperpolymath/verisimdb": {
+      "full_name": "hyperpolymath/verisimdb",
+      "url": "https://github.com/hyperpolymath/verisimdb",
+      "description": "VERIdical SIMulation DataBase — 8-dimensional octad storage with provenance, lineage, temporal versioning, and formal verification",
+      "stars": 5,
+      "language": "Rust",
+      "topics": [
+        "data-integrity",
+        "database",
+        "drift-detection",
+        "epistemic-computing",
+        "epistemic-infrastructure",
+        "equivalence-aware-computing",
+        "formal-verification",
+        "hyperpolymath",
+        "idris2",
+        "octad-storage",
+        "open-source",
+        "provenance-database",
+        "research-software",
+        "rust",
+        "simulation",
+        "temporal-database",
+        "temporal-versioning",
+        "typed-provenance",
+        "veridical-computing",
+        "zig"
+      ]
+    },
+    "iPPLab/embodied-ai-daily-papers": {
+      "full_name": "iPPLab/embodied-ai-daily-papers",
+      "url": "https://github.com/iPPLab/embodied-ai-daily-papers",
+      "description": "Embodied AI Daily Papers public website",
+      "stars": 15,
+      "language": "JavaScript",
+      "topics": []
+    },
+    "iammrduncan/awesome-local-ai": {
+      "full_name": "iammrduncan/awesome-local-ai",
+      "url": "https://github.com/iammrduncan/awesome-local-ai",
+      "description": "awesome repo with list of local ai resources",
+      "stars": 9,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "awesome-ai",
+        "awesome-list",
+        "inference",
+        "llms",
+        "local-ai"
+      ]
+    },
+    "imagineVid/Awesome-seedream-5-pro-prompts-and-skills": {
+      "full_name": "imagineVid/Awesome-seedream-5-pro-prompts-and-skills",
+      "url": "https://github.com/imagineVid/Awesome-seedream-5-pro-prompts-and-skills",
+      "description": "Source-backed Seedream 5.0 Pro prompts with real result images, reference editing, cinematic workflows, and multilingual guides.",
+      "stars": 8,
+      "language": "TypeScript",
+      "topics": []
+    },
+    "inclusionAI/Uni-merge": {
+      "full_name": "inclusionAI/Uni-merge",
+      "url": "https://github.com/inclusionAI/Uni-merge",
+      "description": "Uni-merge: Open-source training-free model merging toolkit for LLMs & MLLMs, combining mainstream baselines with our continuously updated in-house merging algorithms (CADS-Flow, CalibFlow, and more).",
+      "stars": 26,
+      "language": "Python",
+      "topics": [
+        "llm",
+        "mllm",
+        "model-merging",
+        "multimodal",
+        "pytorch",
+        "training-free"
+      ]
+    },
+    "intel-retail/loss-prevention": {
+      "full_name": "intel-retail/loss-prevention",
+      "url": "https://github.com/intel-retail/loss-prevention",
+      "description": "The Loss Prevention Pipeline System is an open-source reference implementation for building and deploying video analytics pipelines for retail loss prevention use cases. It leverages Intel® hardware and software, GStreamer, and OpenVINO™ to enable scalable, real-time object detection and classification at the edge.",
+      "stars": 13,
+      "language": "Python",
+      "topics": []
+    },
+    "jalberty2018/awesome-comfyui": {
+      "full_name": "jalberty2018/awesome-comfyui",
+      "url": "https://github.com/jalberty2018/awesome-comfyui",
+      "description": "A collection of awesome custom nodes for ComfyUI",
+      "stars": 58,
+      "language": "",
+      "topics": [
+        "ai",
+        "awesome-list",
+        "awesome-readme",
+        "comfyui",
+        "comfyui-custom-node",
+        "comfyui-nodes",
+        "generative-ai"
+      ]
+    },
+    "jerrylin-23/North-America-internships": {
+      "full_name": "jerrylin-23/North-America-internships",
+      "url": "https://github.com/jerrylin-23/North-America-internships",
+      "description": "🍁 Automated tracker for North America Software Engineering, Data Science, Quantitative Research, & AI/ML Internships & Co-ops (Rolling).",
+      "stars": 6,
+      "language": "JavaScript",
+      "topics": [
+        "ashby-api",
+        "canada-internships",
+        "co-op",
+        "greenhouse-api",
+        "internship-tracker",
+        "internships",
+        "job-scraper",
+        "lever-api",
+        "ml-internships",
+        "rolling-internships",
+        "swe-internships"
+      ]
+    },
+    "jianzhnie/awesome-text-to-video": {
+      "full_name": "jianzhnie/awesome-text-to-video",
+      "url": "https://github.com/jianzhnie/awesome-text-to-video",
+      "description": " A Survey on Text-to-Video Generation/Synthesis.",
+      "stars": 762,
+      "language": "Python",
+      "topics": [
+        "aigc",
+        "image-generation",
+        "text-to-image",
+        "text-to-video",
+        "video-generation"
+      ]
+    },
+    "jmbarrancoml/awesome-european-ai": {
+      "full_name": "jmbarrancoml/awesome-european-ai",
+      "url": "https://github.com/jmbarrancoml/awesome-european-ai",
+      "description": "A curated list of European AI companies, research labs, open source projects, and resources",
+      "stars": 53,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-list",
+        "europe",
+        "european-ai",
+        "gdpr",
+        "llm",
+        "machine-learning"
+      ]
+    },
+    "jobright-ai/2026-Engineering-New-Grad": {
+      "full_name": "jobright-ai/2026-Engineering-New-Grad",
+      "url": "https://github.com/jobright-ai/2026-Engineering-New-Grad",
+      "description": "Collection of 2026 New Grad Jobs in Engineering and Development!",
+      "stars": 23,
+      "language": "",
+      "topics": []
+    },
+    "joe1chief/awesome-llm-tech-reports": {
+      "full_name": "joe1chief/awesome-llm-tech-reports",
+      "url": "https://github.com/joe1chief/awesome-llm-tech-reports",
+      "description": "Model releases and technical reports for large language and multimodal models, with a release timeline and a word cloud built from source documents.",
+      "stars": 36,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "arxiv",
+        "awesome-list",
+        "claude",
+        "gemini",
+        "gpt",
+        "large-language-models",
+        "llm",
+        "machine-learning",
+        "technical-report"
+      ]
+    },
+    "joeynyc/awesome-microduck": {
+      "full_name": "joeynyc/awesome-microduck",
+      "url": "https://github.com/joeynyc/awesome-microduck",
+      "description": "A curated list of software, simulators, policies, agent tools and coverage for the Pollen Robotics / Hugging Face Microduck robot",
+      "stars": 251,
+      "language": "JavaScript",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "hugging-face",
+        "microduck",
+        "mujoco",
+        "pollen-robotics",
+        "reinforcement-learning",
+        "robotics"
+      ]
+    },
+    "johe123qwe/github-trending": {
+      "full_name": "johe123qwe/github-trending",
+      "url": "https://github.com/johe123qwe/github-trending",
+      "description": "定时抓取 Github Trending",
+      "stars": 61,
+      "language": "Python",
+      "topics": []
+    },
+    "joshephan/awesome-agent-apis": {
+      "full_name": "joshephan/awesome-agent-apis",
+      "url": "https://github.com/joshephan/awesome-agent-apis",
+      "description": "🤖 A curated list of APIs, tools, and resources for AI agents",
+      "stars": 22,
+      "language": "Python",
+      "topics": []
+    },
+    "joylarkin/AI-Coding-Landscape": {
+      "full_name": "joylarkin/AI-Coding-Landscape",
+      "url": "https://github.com/joylarkin/AI-Coding-Landscape",
+      "description": "AI coding models, agents, CLIs, IDEs, AI app builders, open source tooling, benchmarks",
+      "stars": 77,
+      "language": "",
+      "topics": [
+        "ai-agents",
+        "ai-app-builder",
+        "ai-apps",
+        "ai-assisted-coding",
+        "ai-benchmarks",
+        "ai-coding",
+        "ai-coding-2025",
+        "ai-coding-2026",
+        "ai-coding-agents",
+        "ai-coding-assistant",
+        "ai-coding-landscape",
+        "ai-coding-models",
+        "ai-coding-tools",
+        "ai-ide",
+        "ai-leaderboards",
+        "coding-llm",
+        "coding-models",
+        "vibe-coding",
+        "vibecoding"
+      ]
+    },
+    "js-lee-AI/awesome-llm-agent-papers": {
+      "full_name": "js-lee-AI/awesome-llm-agent-papers",
+      "url": "https://github.com/js-lee-AI/awesome-llm-agent-papers",
+      "description": "LLM agents: curated papers on planning, memory, tool use, multi-agent systems, evaluation, and safety.",
+      "stars": 126,
+      "language": "Python",
+      "topics": [
+        "agent-benchmark",
+        "agent-survey",
+        "agents",
+        "ai-agents",
+        "ai-safety",
+        "autonomous-agents",
+        "awesome",
+        "awesome-list",
+        "large-language-models",
+        "llm",
+        "llm-agents",
+        "llm-safety",
+        "memory",
+        "multi-agent-systems",
+        "paper-list",
+        "planning",
+        "prompt-injection",
+        "survey",
+        "tool-use"
+      ]
+    },
+    "jxucoder/Awesome-Tabular-Foundation-Models": {
+      "full_name": "jxucoder/Awesome-Tabular-Foundation-Models",
+      "url": "https://github.com/jxucoder/Awesome-Tabular-Foundation-Models",
+      "description": "A curated list of resources, papers, and code for Tabular Foundation Models (TFMs), also known as Large Tabular Models (LTMs).",
+      "stars": 25,
+      "language": "",
+      "topics": []
+    },
+    "kaichengyang0828/MLLM-for-Universal-Embedding-Awesome": {
+      "full_name": "kaichengyang0828/MLLM-for-Universal-Embedding-Awesome",
+      "url": "https://github.com/kaichengyang0828/MLLM-for-Universal-Embedding-Awesome",
+      "description": "MLLM-based Universal Embedding Learning Paper List!",
+      "stars": 11,
+      "language": "",
+      "topics": []
+    },
+    "kekko7072/flutter_local_ai": {
+      "full_name": "kekko7072/flutter_local_ai",
+      "url": "https://github.com/kekko7072/flutter_local_ai",
+      "description": "Flutter package for local AI inference using native OS APIs - iOS Foundation Models, Android   ML Kit GenAI, and Windows AI APIs. Zero model downloads required.",
+      "stars": 53,
+      "language": "Dart",
+      "topics": [
+        "ai",
+        "android",
+        "apple",
+        "dart",
+        "dart-package",
+        "flutter",
+        "flutter-package",
+        "flutter-plugin",
+        "foundation-models",
+        "gen-ai",
+        "ios",
+        "local-ai",
+        "ml-kit",
+        "offline-ai",
+        "text-generation",
+        "windows",
+        "windows-ai"
+      ]
+    },
+    "kennethleungty/Finance-LLMs": {
+      "full_name": "kennethleungty/Finance-LLMs",
+      "url": "https://github.com/kennethleungty/Finance-LLMs",
+      "description": "Comprehensive Compilation of Real-World LLM & AI Agent Use Cases in Financial Services",
+      "stars": 150,
+      "language": "",
+      "topics": [
+        "agent",
+        "agent-skill",
+        "agentic",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "artificial-intelligence",
+        "banking",
+        "domain-specific-models",
+        "finance",
+        "finance-llm",
+        "finance-llms",
+        "financial-services",
+        "fine-tuning",
+        "generative-ai",
+        "insurance",
+        "large-language-model",
+        "large-language-models",
+        "llm",
+        "machine-learning"
+      ]
+    },
+    "kkpkishan/llm-infra-planner": {
+      "full_name": "kkpkishan/llm-infra-planner",
+      "url": "https://github.com/kkpkishan/llm-infra-planner",
+      "description": "A public tool to estimate GPU, VRAM, RAM, disk, and system requirements for running or training LLMs locally.",
+      "stars": 13,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "capacity-planning",
+        "deep-learning",
+        "disk",
+        "genai",
+        "gpu",
+        "hardware-planning",
+        "inference",
+        "infrastructure",
+        "llm",
+        "local-llm",
+        "machine-learning",
+        "training",
+        "vram"
+      ]
+    },
+    "krishnakaushik25/Similar-Images-Finder": {
+      "full_name": "krishnakaushik25/Similar-Images-Finder",
+      "url": "https://github.com/krishnakaushik25/Similar-Images-Finder",
+      "description": "Built an image similarity application using Python to search and find images of products that are similar to any given product. Implemented the K-Nearest Neighbor algorithm to find products with maximum similarity.",
+      "stars": 6,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "elasticsearch",
+        "knn-classifier",
+        "similarity-search"
+      ]
+    },
+    "krishshah249/Retail-Shelf-Monitoring-and-Product-Detection": {
+      "full_name": "krishshah249/Retail-Shelf-Monitoring-and-Product-Detection",
+      "url": "https://github.com/krishshah249/Retail-Shelf-Monitoring-and-Product-Detection",
+      "description": "",
+      "stars": 5,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "kzndotsh/stars": {
+      "full_name": "kzndotsh/stars",
+      "url": "https://github.com/kzndotsh/stars",
+      "description": "My endless obsession for finding new shit.",
+      "stars": 30,
+      "language": "",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "awesome-list-template",
+        "awesome-lists",
+        "awesome-resources",
+        "github",
+        "githubstars",
+        "list",
+        "lists",
+        "open-source",
+        "random",
+        "research",
+        "software",
+        "starlist",
+        "stars",
+        "technology",
+        "tools"
+      ]
+    },
+    "leeex1/Quillan-Ronin": {
+      "full_name": "leeex1/Quillan-Ronin",
+      "url": "https://github.com/leeex1/Quillan-Ronin",
+      "description": "Quillan-Ronin v5.5 — council-architecture AI: 34 expert personas (C1-C34) + C0 orchestrator, dense-pull MoE, ternary/BitNet. Mini 0.6B, Flagship 1.574B (1,574,105,845 params, 16L, hidden 2048, FFN 8192, vocab 200,005, header-verified Dec 19, 2026).",
+      "stars": 31,
+      "language": "HTML",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "custom",
+        "engineering",
+        "prompt",
+        "prompt-engineering",
+        "prompt-toolkit"
+      ]
+    },
+    "leofan90/Awesome-World-Models": {
+      "full_name": "leofan90/Awesome-World-Models",
+      "url": "https://github.com/leofan90/Awesome-World-Models",
+      "description": "A comprehensive list of papers for the definition of World Models and using World Models for General Video Generation, Embodied AI, and Autonomous Driving, including papers, codes, and related websites.",
+      "stars": 2079,
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "autonomous-driving",
+        "awesome",
+        "deep-learning",
+        "embodied-ai",
+        "future-prediction",
+        "video-prediction",
+        "world-model"
+      ]
+    },
+    "liliu-avril/Awesome-Segment-Anything": {
+      "full_name": "liliu-avril/Awesome-Segment-Anything",
+      "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
+      "description": "This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM). ",
+      "stars": 1232,
+      "language": "",
+      "topics": []
+    },
+    "liutaocode/Video-Generation-arxiv-daily": {
+      "full_name": "liutaocode/Video-Generation-arxiv-daily",
+      "url": "https://github.com/liutaocode/Video-Generation-arxiv-daily",
+      "description": "Automatically Update Video Generation Papers Daily using Github Actions (Update Every 12th hours)",
+      "stars": 25,
+      "language": "Python",
+      "topics": []
+    },
+    "losebird/dsh-plugin-market": {
+      "full_name": "losebird/dsh-plugin-market",
+      "url": "https://github.com/losebird/dsh-plugin-market",
+      "description": "DeepSeek Harness plugins market｜DSH 插件市场",
+      "stars": 35,
+      "language": "JavaScript",
+      "topics": [
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugin-market",
+        "market"
+      ]
+    },
+    "lucas-figueiredo-m/radar": {
+      "full_name": "lucas-figueiredo-m/radar",
+      "url": "https://github.com/lucas-figueiredo-m/radar",
+      "description": "",
+      "stars": 7,
+      "language": "TypeScript",
+      "topics": []
+    },
+    "lwpyh/Awesome-MLLM-Reasoning-Collection": {
+      "full_name": "lwpyh/Awesome-MLLM-Reasoning-Collection",
+      "url": "https://github.com/lwpyh/Awesome-MLLM-Reasoning-Collection",
+      "description": "A collection of multimodal reasoning papers, codes, datasets, benchmarks and resources.",
+      "stars": 43,
+      "language": "",
+      "topics": []
+    },
+    "maahibhama/PulseRN": {
+      "full_name": "maahibhama/PulseRN",
+      "url": "https://github.com/maahibhama/PulseRN",
+      "description": "Local-first React Native debugger with one timeline for native logs, network, Redux, navigation, storage, performance, errors, and MCP.",
+      "stars": 11,
+      "language": "TypeScript",
+      "topics": [
+        "debugging",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "expo",
+        "network-inspector",
+        "open-source",
+        "performance-monitoring",
+        "react-native",
+        "react-native-cli",
+        "react-native-debugger",
+        "react-navigation",
+        "redux",
+        "typescript"
+      ]
+    },
+    "madhurimarawat/Machine-Learning-Using-Python": {
+      "full_name": "madhurimarawat/Machine-Learning-Using-Python",
+      "url": "https://github.com/madhurimarawat/Machine-Learning-Using-Python",
+      "description": "This repository contains machine learning programs in the Python programming language.",
+      "stars": 8,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "breast-cancer-dataset",
+        "data-cleaning",
+        "decision-tree",
+        "deep-learning",
+        "iris-dataset",
+        "kaggle-datasets",
+        "knn",
+        "machine-learning-algorithms",
+        "matplotlib",
+        "pandas",
+        "pca",
+        "python",
+        "random-forest",
+        "scikit-learn",
+        "single-neuron-neural-network",
+        "supervised-learning",
+        "supervised-learning-algorithms",
+        "svm",
+        "unsupervised-learning-algorithms",
+        "wine-dataset"
+      ]
+    },
+    "mahdims/researchmate": {
+      "full_name": "mahdims/researchmate",
+      "url": "https://github.com/mahdims/researchmate",
+      "description": "Stay current on high-quality work at the Operations Research × AI intersection. A research agent performs deep, multi-pass analysis of each paper, scores relevance, and curates what matters, helping you spot trends and gaps faster.",
+      "stars": 11,
+      "language": "Python",
+      "topics": [
+        "ai-infrastructure",
+        "ai-research",
+        "artificial-intelligence",
+        "automatic-algorithm-design",
+        "awesome-list",
+        "combinatorial-optimization",
+        "evolutionary-algorithms",
+        "llm-agents",
+        "machine-learning",
+        "operations-research",
+        "optimization",
+        "optimization-modeling",
+        "reinforcement-learning",
+        "system-design"
+      ]
+    },
+    "mallahyari/ml-practical-usecases": {
+      "full_name": "mallahyari/ml-practical-usecases",
+      "url": "https://github.com/mallahyari/ml-practical-usecases",
+      "description": "A database of 650 Machine Learning (ML) system design case studies from 100+ companies.",
+      "stars": 1311,
+      "language": "",
+      "topics": []
+    },
+    "manuelpaulo/awesome-mitnc": {
+      "full_name": "manuelpaulo/awesome-mitnc",
+      "url": "https://github.com/manuelpaulo/awesome-mitnc",
+      "description": "2,750 projects adopting MITNC (MIT + No Capture 1.1 + original 1.0) — 83 confirmed on 1.1, 1,669 confirmed by LICENSE file, 25 compared",
+      "stars": 63,
+      "language": "Python",
+      "topics": [
+        "awesome-list",
+        "awesome-lists",
+        "mitnc",
+        "mitnc-1-0",
+        "mitnc-1-1",
+        "mitnc-alternative",
+        "mitnc-license",
+        "no-capture"
+      ]
+    },
+    "marco-jardim/mcp_trunc_proxy": {
+      "full_name": "marco-jardim/mcp_trunc_proxy",
+      "url": "https://github.com/marco-jardim/mcp_trunc_proxy",
+      "description": "A generic stdio MCP truncation proxy",
+      "stars": 6,
+      "language": "JavaScript",
+      "topics": []
+    },
+    "matrix-agent/awesome-agentic-world-modeling": {
+      "full_name": "matrix-agent/awesome-agentic-world-modeling",
+      "url": "https://github.com/matrix-agent/awesome-agentic-world-modeling",
+      "description": "Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond",
+      "stars": 345,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "awesome",
+        "awesome-list",
+        "awesome-readme",
+        "multimodal",
+        "world-modeling",
+        "world-models"
+      ]
+    },
+    "mcsrainbow/chinese-internet-jargon": {
+      "full_name": "mcsrainbow/chinese-internet-jargon",
+      "url": "https://github.com/mcsrainbow/chinese-internet-jargon",
+      "description": "Chinese Internet Jargon 互联网黑话词汇及解释翻译",
+      "stars": 73,
+      "language": "",
+      "topics": []
+    },
+    "mdozmorov/MachineLearning_notes": {
+      "full_name": "mdozmorov/MachineLearning_notes",
+      "url": "https://github.com/mdozmorov/MachineLearning_notes",
+      "description": "Machine learning and deep learning resources",
+      "stars": 574,
+      "language": "",
+      "topics": [
+        "deep-learning",
+        "machine-learning"
+      ]
+    },
+    "mehdichaouch/awesome-stars": {
+      "full_name": "mehdichaouch/awesome-stars",
+      "url": "https://github.com/mehdichaouch/awesome-stars",
+      "description": "⭐ My own GitHub stars",
+      "stars": 16,
+      "language": "",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "list",
+        "lists"
+      ]
+    },
+    "memoryunreal/awesome-whole-body-control": {
+      "full_name": "memoryunreal/awesome-whole-body-control",
+      "url": "https://github.com/memoryunreal/awesome-whole-body-control",
+      "description": "",
+      "stars": 9,
+      "language": "Python",
+      "topics": []
+    },
+    "mirzayasirabdullahbaig07/Top-MachineLearning-DeepLearning-Projects": {
+      "full_name": "mirzayasirabdullahbaig07/Top-MachineLearning-DeepLearning-Projects",
+      "url": "https://github.com/mirzayasirabdullahbaig07/Top-MachineLearning-DeepLearning-Projects",
+      "description": "A curated collection of 10+ end-to-end AI/ML/DL projects showcasing real-world problem-solving, data analysis, and model deployment using Streamlit. Each project demonstrates the use of cutting-edge algorithms in healthcare, finance, NLP, and computer vision. Perfect for learning, inspiration.",
+      "stars": 54,
+      "language": "",
+      "topics": [
+        "ai-projects",
+        "aialgorithm",
+        "data-science",
+        "deeplearning",
+        "deployment",
+        "dsa",
+        "llms",
+        "machinelearning",
+        "nlp",
+        "projectsmanagement",
+        "python",
+        "streamlit"
+      ]
+    },
+    "mitharvardwai/mitxharvard-wai-resources": {
+      "full_name": "mitharvardwai/mitxharvard-wai-resources",
+      "url": "https://github.com/mitharvardwai/mitxharvard-wai-resources",
+      "description": "Compilation of ML/AI Resources for Members of MITxHarvard Women in AI",
+      "stars": 11,
+      "language": "",
+      "topics": []
+    },
+    "ml-patterns/ml-patterns": {
+      "full_name": "ml-patterns/ml-patterns",
+      "url": "https://github.com/ml-patterns/ml-patterns",
+      "description": "",
+      "stars": 6,
+      "language": "",
+      "topics": []
+    },
+    "msight-tech/imaterialist-product-2019": {
+      "full_name": "msight-tech/imaterialist-product-2019",
+      "url": "https://github.com/msight-tech/imaterialist-product-2019",
+      "description": "iMaterialist Challenge on Product Recognition at FGVC6, CVPR 2019",
+      "stars": 102,
+      "language": "",
+      "topics": []
+    },
+    "mustafatawfiq/Smart-Retail-Checkout-System": {
+      "full_name": "mustafatawfiq/Smart-Retail-Checkout-System",
+      "url": "https://github.com/mustafatawfiq/Smart-Retail-Checkout-System",
+      "description": "The system detects and recognizes the items without manual barcode scanning, displaying a real-time breakdown of recognized products on a screen.",
+      "stars": 10,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "mwasifanwar/RetailMind-AI": {
+      "full_name": "mwasifanwar/RetailMind-AI",
+      "url": "https://github.com/mwasifanwar/RetailMind-AI",
+      "description": "AI-powered retail analytics platform that uses computer vision to track customer behavior, optimize store layouts, manage inventory, and provide personalized shopping recommendations using transformer architectures.",
+      "stars": 11,
+      "language": "Python",
+      "topics": [
+        "computer-vision",
+        "computer-vision-algorithms",
+        "computer-vision-opencv",
+        "computer-vision-tools",
+        "customer-analytics",
+        "deep-learning",
+        "deep-learning-algorithms",
+        "deep-learning-framework",
+        "inventory-management",
+        "inventory-management-dashboard",
+        "recommendation-systems",
+        "retail-analytics",
+        "transformer",
+        "transformer-models"
+      ]
+    },
+    "mxsm/rocketmq-rust": {
+      "full_name": "mxsm/rocketmq-rust",
+      "url": "https://github.com/mxsm/rocketmq-rust",
+      "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI Agent, MCP, and AI-SRE capabilities.",
+      "stars": 1600,
+      "language": "Rust",
+      "topics": [
+        "ai-sre",
+        "cloud-native",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "messaging",
+        "rocketmq",
+        "rocketmq-rust",
+        "rocketmq-rust-client",
+        "rocketmq-rust-sdk",
+        "rust",
+        "tauri"
+      ]
+    },
+    "mybigday/llama.rn": {
+      "full_name": "mybigday/llama.rn",
+      "url": "https://github.com/mybigday/llama.rn",
+      "description": "React Native binding of llama.cpp",
+      "stars": 1094,
+      "language": "C",
+      "topics": [
+        "android",
+        "ios",
+        "llama",
+        "llama-cpp",
+        "llm",
+        "react-native"
+      ]
+    },
+    "myccarl/ai-shortVideo-pipeline": {
+      "full_name": "myccarl/ai-shortVideo-pipeline",
+      "url": "https://github.com/myccarl/ai-shortVideo-pipeline",
+      "description": "Open-source AI short-video factory: one idea in, a finished film out. Arrange characters, places and props on a canvas, reshoot shot by shot, and turn product photos into selling videos. Self-hosted.",
+      "stars": 849,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-pipeline",
+        "circuit-breaker",
+        "clip-model",
+        "deepseek",
+        "docker-compose",
+        "failover",
+        "fastapi",
+        "ffmpeg",
+        "java",
+        "kling",
+        "langfuse",
+        "llm",
+        "multi-model",
+        "prompt-engineering",
+        "python",
+        "resilience4j",
+        "short-video",
+        "spring-boot",
+        "video-generation"
+      ]
+    },
+    "najzdev/smart-retail-shelf-monitoring": {
+      "full_name": "najzdev/smart-retail-shelf-monitoring",
+      "url": "https://github.com/najzdev/smart-retail-shelf-monitoring",
+      "description": "Raspberry Pi computer paired with a camera acts as a smart shelf watcher, using AI to count products in real time (real-time computer vision)",
+      "stars": 5,
+      "language": "Python",
+      "topics": []
+    },
+    "natemurthy/world-models": {
+      "full_name": "natemurthy/world-models",
+      "url": "https://github.com/natemurthy/world-models",
+      "description": "A public study and examination of world models in applied AI research engineering",
+      "stars": 14,
+      "language": "",
+      "topics": []
+    },
+    "negarprh/Canadian-Tech-Internships-2027": {
+      "full_name": "negarprh/Canadian-Tech-Internships-2027",
+      "url": "https://github.com/negarprh/Canadian-Tech-Internships-2027",
+      "description": "A curated, regularly updated list of Canadian tech internships for Summer, Fall, and Winter 2027. Includes computer science, software engineering, software development, data, and IT internships across major Canadian cities and remote roles, with verified opportunities for students studying in Canada.",
+      "stars": 1474,
+      "language": "",
+      "topics": [
+        "2026",
+        "2027",
+        "canada",
+        "canada-coop",
+        "canada-internships",
+        "canada-software-internship",
+        "canadian-tech-internship-2027",
+        "canadian-tech-internships",
+        "computer-science",
+        "coop",
+        "cs-internship",
+        "internship",
+        "programming-internship",
+        "software-development",
+        "software-engineering",
+        "software-internships",
+        "summer-2027-internships",
+        "swe-internship-2027",
+        "swe-internships",
+        "tech-internship"
+      ]
+    },
+    "nexu-io/open-design": {
+      "full_name": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "stars": 113517,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design",
+        "cursor-design",
+        "deepseek",
+        "deepseek-harness",
+        "design-systems",
+        "desktop-app",
+        "desktop-apps",
+        "dsh",
+        "dsh-plugin",
+        "figma-alternative",
+        "hermes-agent",
+        "local-first",
+        "prototyping",
+        "ui-generator",
+        "vibe-coding"
+      ]
+    },
+    "nick7nlp/Awesome-LLM-On-Policy-Distillation": {
+      "full_name": "nick7nlp/Awesome-LLM-On-Policy-Distillation",
+      "url": "https://github.com/nick7nlp/Awesome-LLM-On-Policy-Distillation",
+      "description": "A curated collection of papers and resources on On-Policy Distillation for Large Language Models.",
+      "stars": 606,
+      "language": "Python",
+      "topics": [
+        "awesome-list",
+        "awesome-opd",
+        "awesomeopd",
+        "github-pages",
+        "knowledge-distillation",
+        "large-language-models",
+        "llm",
+        "on-policy-distillation",
+        "opd",
+        "opd-survey",
+        "opdhub",
+        "rlhf",
+        "survey"
+      ]
+    },
+    "nowork-studio/awesome-ai-startups": {
+      "full_name": "nowork-studio/awesome-ai-startups",
+      "url": "https://github.com/nowork-studio/awesome-ai-startups",
+      "description": "A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-funded products only.",
+      "stars": 262,
+      "language": "",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "awesome",
+        "awesome-ai",
+        "awesome-list",
+        "geo",
+        "marketing",
+        "marketing-automation",
+        "marketing-tools",
+        "mcp",
+        "mcp-server",
+        "seo"
+      ]
+    },
+    "omnimux-ai/omnimux-client": {
+      "full_name": "omnimux-ai/omnimux-client",
+      "url": "https://github.com/omnimux-ai/omnimux-client",
+      "description": "Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。",
+      "stars": 185,
+      "language": "JavaScript",
+      "topics": [
+        "ad-creative",
+        "agent-skills",
+        "ai-agents",
+        "ai-marketing",
+        "ai-video",
+        "ai-video-generator",
+        "content-creation",
+        "deepseek-harness",
+        "digital-human",
+        "dsh-plugin",
+        "ecommerce",
+        "electron",
+        "ffmpeg",
+        "short-video",
+        "ugc",
+        "ugc-video",
+        "video-automation",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ]
+    },
+    "open-edge-platform/edge-ai-libraries": {
+      "full_name": "open-edge-platform/edge-ai-libraries",
+      "url": "https://github.com/open-edge-platform/edge-ai-libraries",
+      "description": "Libraries, microservices, tools, and other reference software, supporting development of performance-optimized Edge AI applications.",
+      "stars": 184,
+      "language": "Python",
+      "topics": [
+        "libraries",
+        "microservices",
+        "samples",
+        "tools"
+      ]
+    },
+    "parastejpal987-cmyk/opticparse-public": {
+      "full_name": "parastejpal987-cmyk/opticparse-public",
+      "url": "https://github.com/parastejpal987-cmyk/opticparse-public",
+      "description": "Stealth Multimodal Web Scraper & 0-Day Phishing Shield for AI Agents. Alternative to Firecrawl & Crawl4AI with zero-CSS vision extraction, 200 free trial credits, and native LangChain / ElizaOS / MCP support.",
+      "stars": 5,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "anti-bot",
+        "autonomous-agents",
+        "coinbase-agentkit",
+        "crawl4ai-alternative",
+        "cybersecurity",
+        "elizaos",
+        "firecrawl-alternative",
+        "langchain",
+        "llamaindex",
+        "mcp",
+        "model-context-protocol",
+        "phishing-detection",
+        "python3",
+        "rag",
+        "threat-intelligence",
+        "typescript",
+        "vision-language-models",
+        "web-scraping",
+        "zero-day"
+      ]
+    },
+    "pattyish/price-tag-detection-system": {
+      "full_name": "pattyish/price-tag-detection-system",
+      "url": "https://github.com/pattyish/price-tag-detection-system",
+      "description": "a production-ready computer vision pipeline that detects retail shelf price tags with YOLO and extracts structured pricing text using OCR for automated audits and price compliance.",
+      "stars": 6,
+      "language": "Python",
+      "topics": []
+    },
+    "perixtar/Tech-OA-Interview-Questions": {
+      "full_name": "perixtar/Tech-OA-Interview-Questions",
+      "url": "https://github.com/perixtar/Tech-OA-Interview-Questions",
+      "description": "Daily updated list of Tech Company OAs and Interview Problems. Save your time from finding them all over the internet.",
+      "stars": 7796,
+      "language": "Python",
+      "topics": [
+        "amazon",
+        "amazon-interview",
+        "amazon-interview-practice",
+        "amazon-interview-preparation",
+        "fulltime",
+        "internship",
+        "interview-preparation",
+        "interview-questions",
+        "online-assessments",
+        "university"
+      ]
+    },
+    "player0718/awesome-ego-video-datasets": {
+      "full_name": "player0718/awesome-ego-video-datasets",
+      "url": "https://github.com/player0718/awesome-ego-video-datasets",
+      "description": "🎥 [Awesome] Egocentric / First-Person Video Datasets 📚 Papers, Benchmarks & Resources for Ego Vision",
+      "stars": 245,
+      "language": "",
+      "topics": [
+        "awesome-list",
+        "computer-vision",
+        "datasets",
+        "egocentric-datasets",
+        "egocentric-vision",
+        "first-person-video",
+        "video-datasets"
+      ]
+    },
+    "poweredbyai-directory/best-ai-tools-poweredbyai": {
+      "full_name": "poweredbyai-directory/best-ai-tools-poweredbyai",
+      "url": "https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai",
+      "description": "Curated directory of the best AI tools, AI agents, and AI websites to discover, compare, and submit tools — by PoweredbyAI.",
+      "stars": 5,
+      "language": "",
+      "topics": [
+        "ai-agents",
+        "ai-directory",
+        "ai-software",
+        "ai-tools",
+        "ai-tools-list",
+        "artificial-intelligence",
+        "awesome-list",
+        "developer-tools",
+        "free-ai-tools",
+        "machine-learning",
+        "marketing-tools",
+        "productivity-tools",
+        "saas",
+        "startup-tools"
+      ]
+    },
+    "qixing-jk/all-api-hub": {
+      "full_name": "qixing-jk/all-api-hub",
+      "url": "https://github.com/qixing-jk/all-api-hub",
+      "description": "All-in-one New-API/Sub2API account hub: balance/usage dashboard, auto check-in, one-click keys, price comparison, health checks, plus advanced channel management | 一站式 New-API/Sub2API 等中转站账号管理：余额/用量看板、自动签到、密钥一键使用、价格对比、可用性测试，另提供高级渠道管理",
+      "stars": 5512,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "cc-switch",
+        "chatgpt",
+        "chatgpt-api",
+        "cherrystudio",
+        "claude",
+        "claude-code",
+        "cliproxyapi",
+        "codex",
+        "new-api",
+        "newapi",
+        "one-api",
+        "openai",
+        "openrouter",
+        "sub2api",
+        "voapi"
+      ]
+    },
+    "quant-scraper/AI-ML-Internships-New-Grad-2027": {
+      "full_name": "quant-scraper/AI-ML-Internships-New-Grad-2027",
+      "url": "https://github.com/quant-scraper/AI-ML-Internships-New-Grad-2027",
+      "description": "2027 AI internships and new grad roles at OpenAI, Anthropic, Google DeepMind, xAI, Mistral and 30+ AI companies: research, ML engineering and software roles. Updated every 6 hours.",
+      "stars": 13,
+      "language": "",
+      "topics": [
+        "ai-internship",
+        "ai-interview",
+        "career",
+        "internship",
+        "jobs",
+        "machine-learning",
+        "ml-internship",
+        "new-grad",
+        "research-internship",
+        "summer-2027"
+      ]
+    },
+    "recnepspencer/worth": {
+      "full_name": "recnepspencer/worth",
+      "url": "https://github.com/recnepspencer/worth",
+      "description": "A typed Rust runtime platform for authoritative state, incremental computation, durable storage, application execution, and UI.",
+      "stars": 5,
+      "language": "Rust",
+      "topics": [
+        "database",
+        "reactive",
+        "runtime",
+        "rust",
+        "source-available"
+      ]
+    },
+    "rempeople/RetailGlue": {
+      "full_name": "rempeople/RetailGlue",
+      "url": "https://github.com/rempeople/RetailGlue",
+      "description": "",
+      "stars": 8,
+      "language": "Python",
+      "topics": []
+    },
+    "renoise-ai/awesome-seedance-2-5-prompts": {
+      "full_name": "renoise-ai/awesome-seedance-2-5-prompts",
+      "url": "https://github.com/renoise-ai/awesome-seedance-2-5-prompts",
+      "description": "Curated official Seedance 2.5 video prompts (ByteDance/Volcano Ark preview) — copy & run in Renoise",
+      "stars": 8,
+      "language": "TypeScript",
+      "topics": []
+    },
+    "renoise-ai/renoise-plugins-official": {
+      "full_name": "renoise-ai/renoise-plugins-official",
+      "url": "https://github.com/renoise-ai/renoise-plugins-official",
+      "description": "AI video production skills by Renoise — creative direction, generation, analysis, e-commerce content, and download.",
+      "stars": 76,
+      "language": "TypeScript",
+      "topics": []
+    },
+    "rochacbruno/my-awesome-stars": {
+      "full_name": "rochacbruno/my-awesome-stars",
+      "url": "https://github.com/rochacbruno/my-awesome-stars",
+      "description": "",
+      "stars": 18,
+      "language": "",
+      "topics": []
+    },
+    "rohanmistry231/Computer-Vision-Interview-Preparation": {
+      "full_name": "rohanmistry231/Computer-Vision-Interview-Preparation",
+      "url": "https://github.com/rohanmistry231/Computer-Vision-Interview-Preparation",
+      "description": "A comprehensive resource for mastering computer vision, featuring practice problems, code examples, and interview-focused concepts using Python and OpenCV. Covers image processing, object detection, and deep learning models for technical interview success.",
+      "stars": 38,
+      "language": "Python",
+      "topics": [
+        "computer-vision-opencv",
+        "deep-learning",
+        "image-processing",
+        "interview-preparation",
+        "machine-learning",
+        "object-detection",
+        "opencv3",
+        "python"
+      ]
+    },
+    "rokopi-byte/shelf_management": {
+      "full_name": "rokopi-byte/shelf_management",
+      "url": "https://github.com/rokopi-byte/shelf_management",
+      "description": "Dataset and Codebase for \"Shelf Management: a Deep Learning-Based system for shelf visual monitoring\" https://doi.org/10.1016/j.eswa.2024.124635",
+      "stars": 17,
+      "language": "Python",
+      "topics": []
+    },
+    "sakhadib/Awesome-Bangla-NLP-Papers": {
+      "full_name": "sakhadib/Awesome-Bangla-NLP-Papers",
+      "url": "https://github.com/sakhadib/Awesome-Bangla-NLP-Papers",
+      "description": "Bangla NLP Papers",
+      "stars": 24,
+      "language": "TeX",
+      "topics": [
+        "bangla",
+        "bangla-nlp",
+        "bengali",
+        "bengali-nlp",
+        "information",
+        "nlp",
+        "research"
+      ]
+    },
+    "sayakpaul/Grocery-Product-Detection": {
+      "full_name": "sayakpaul/Grocery-Product-Detection",
+      "url": "https://github.com/sayakpaul/Grocery-Product-Detection",
+      "description": "This repository builds a product detection model to recognize products from grocery shelf images.",
+      "stars": 99,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "detection",
+        "product-recognition",
+        "tfod-api",
+        "vision"
+      ]
+    },
+    "scroobius-pip/fudge-design-md": {
+      "full_name": "scroobius-pip/fudge-design-md",
+      "url": "https://github.com/scroobius-pip/fudge-design-md",
+      "description": "DESIGN.md guides generated from real website references captured by Fudge.",
+      "stars": 129,
+      "language": "JavaScript",
+      "topics": [
+        "ai-design",
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "figmadesign",
+        "google-stitch",
+        "landing-page",
+        "vibe-coding",
+        "vibecoding",
+        "website-design"
+      ]
+    },
+    "siddhantmaharana/counting-objects": {
+      "full_name": "siddhantmaharana/counting-objects",
+      "url": "https://github.com/siddhantmaharana/counting-objects",
+      "description": "This project aims to count the retail objects present in the image. It uses OpenCV and Deep Learning models to count the images",
+      "stars": 28,
+      "language": "Jupyter Notebook",
+      "topics": []
+    },
+    "sjsj0101/good-quant-ai-papers": {
+      "full_name": "sjsj0101/good-quant-ai-papers",
+      "url": "https://github.com/sjsj0101/good-quant-ai-papers",
+      "description": "Curated top-conference papers for quantitative finance and asset management",
+      "stars": 7,
+      "language": "Python",
+      "topics": [
+        "asset-management",
+        "awesome-list",
+        "financial-machine-learning",
+        "machine-learning",
+        "portfolio-management",
+        "quantitative-finance",
+        "quantitative-investing",
+        "research-papers"
+      ]
+    },
+    "smiles724/Awesome-LLM-RLVR": {
+      "full_name": "smiles724/Awesome-LLM-RLVR",
+      "url": "https://github.com/smiles724/Awesome-LLM-RLVR",
+      "description": "Collection of latest papers and materials in the area of RLVR! ",
+      "stars": 143,
+      "language": "Python",
+      "topics": []
+    },
+    "soaring-xiongkulu/easyaiot": {
+      "full_name": "soaring-xiongkulu/easyaiot",
+      "url": "https://github.com/soaring-xiongkulu/easyaiot",
+      "description": "我希望全世界都能使用这个系统，实现AI的真正0门槛，人人都能体验到AI带来的好处，而并不只是掌握在少数人手里。支持上千种垂直场景，支持AI模型定制化和AI算法定制化开发 深度融合，赋能万物智视：EasyAIoT 构筑了物联网设备（尤其是海量摄像头）的高效接入与管控网络。我们深度融合流媒体实时传输技术与前沿人工智能（AI），打造一体化服务核心。这套方案不仅打通了异构设备的互联互通，更将高清视频流与强大的AI解析引擎深度集成，赋予监控系统“智能之眼”——精准实现人脸识别、异常行为分析、风险人员布控周界入侵检测。",
+      "stars": 794,
+      "language": "Python",
+      "topics": []
+    },
+    "sonak11/internatlas": {
+      "full_name": "sonak11/internatlas",
+      "url": "https://github.com/sonak11/internatlas",
+      "description": "Summer 2027 and off-season US internships. Software, data and ML, hardware, quant, and product roles, updated hourly.",
+      "stars": 10,
+      "language": "Python",
+      "topics": [
+        "2027",
+        "2027-internships",
+        "computer-science",
+        "internship",
+        "internship-project",
+        "internships",
+        "jobs",
+        "research",
+        "software-engineering",
+        "swe",
+        "swe-internship-2027",
+        "swe-internships",
+        "university",
+        "work"
+      ]
+    },
+    "sovyx-ai/sovyx": {
+      "full_name": "sovyx-ai/sovyx",
+      "url": "https://github.com/sovyx-ai/sovyx",
+      "description": "Sovereign AI companion - cognitive architecture, persistent memory, emotional modeling, and voice interface. Local-first. Runs on Pi 5.",
+      "stars": 10,
+      "language": "Python",
+      "topics": []
+    },
+    "sparsha-2011/physical-ai-learning-journey": {
+      "full_name": "sparsha-2011/physical-ai-learning-journey",
+      "url": "https://github.com/sparsha-2011/physical-ai-learning-journey",
+      "description": "All the study materials required for the NVIDIA OpenUSD Professional Development Certification (NCP-OUSD)",
+      "stars": 11,
+      "language": "Python",
+      "topics": []
+    },
+    "spatial-agi/awesome-spatial-intelligence": {
+      "full_name": "spatial-agi/awesome-spatial-intelligence",
+      "url": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+      "description": "The paper list of Spatial Intelligence",
+      "stars": 46,
+      "language": "TeX",
+      "topics": [
+        "spatial-analysis",
+        "spatial-generation",
+        "spatial-intelligence",
+        "spatial-interaction",
+        "spatial-perception",
+        "spatial-reasoning",
+        "spatial-representation"
+      ]
+    },
+    "stevelaskaridis/awesome-mobile-llm": {
+      "full_name": "stevelaskaridis/awesome-mobile-llm",
+      "url": "https://github.com/stevelaskaridis/awesome-mobile-llm",
+      "description": "Awesome Mobile LLMs",
+      "stars": 424,
+      "language": "",
+      "topics": []
+    },
+    "sujalrajapure/Top_unique_project_list": {
+      "full_name": "sujalrajapure/Top_unique_project_list",
+      "url": "https://github.com/sujalrajapure/Top_unique_project_list",
+      "description": "",
+      "stars": 76,
+      "language": "",
+      "topics": []
+    },
+    "superiorlu/AITreasureBox": {
+      "full_name": "superiorlu/AITreasureBox",
+      "url": "https://github.com/superiorlu/AITreasureBox",
+      "description": "🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎",
+      "stars": 939,
+      "language": "Ruby",
+      "topics": [
+        "agentic",
+        "agi",
+        "ai",
+        "ai-gents",
+        "ai-prompts",
+        "ai-tools",
+        "alpaca",
+        "awesome-list",
+        "deep-learning",
+        "deepseek",
+        "gpt",
+        "harness",
+        "llama",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "openai"
+      ]
+    },
+    "sutaoyu/awesome-ai-security-agents": {
+      "full_name": "sutaoyu/awesome-ai-security-agents",
+      "url": "https://github.com/sutaoyu/awesome-ai-security-agents",
+      "description": ":sparkles: Awesome things about AI security agents. Papers / Repos / Blogs / ...",
+      "stars": 9,
+      "language": "Python",
+      "topics": []
+    },
+    "svg153/awesome-stars": {
+      "full_name": "svg153/awesome-stars",
+      "url": "https://github.com/svg153/awesome-stars",
+      "description": "",
+      "stars": 12,
+      "language": "JavaScript",
+      "topics": [
+        "awesome-list"
+      ]
+    },
+    "taishi-i/awesome-ChatGPT-repositories": {
+      "full_name": "taishi-i/awesome-ChatGPT-repositories",
+      "url": "https://github.com/taishi-i/awesome-ChatGPT-repositories",
+      "description": "A curated list of open source GitHub repositories related to ChatGPT, the OpenAI API, and Codex. Searchable via Claude Code  and Codex skills.",
+      "stars": 3445,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "ai",
+        "awesome",
+        "awesome-list",
+        "chatgpt",
+        "codex",
+        "gpt-5",
+        "llm",
+        "openai",
+        "skills"
+      ]
+    },
+    "tech-andgar/awesome-stars": {
+      "full_name": "tech-andgar/awesome-stars",
+      "url": "https://github.com/tech-andgar/awesome-stars",
+      "description": "A curated list of my GitHub stars by stargazed",
+      "stars": 22,
+      "language": "",
+      "topics": []
+    },
+    "the911fund/skill-of-skills": {
+      "full_name": "the911fund/skill-of-skills",
+      "url": "https://github.com/the911fund/skill-of-skills",
+      "description": "The quality-ranked discovery engine for AI coding skills, plugins and MCP servers across Claude Code, Codex, Cursor, Windsurf, Cline and more.",
+      "stars": 92,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-tools",
+        "automation",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "discovery-engine",
+        "mcp",
+        "mcp-servers",
+        "n8n",
+        "open-source",
+        "plugins",
+        "skills"
+      ]
+    },
+    "thedaviddias/llms-txt-hub": {
+      "full_name": "thedaviddias/llms-txt-hub",
+      "url": "https://github.com/thedaviddias/llms-txt-hub",
+      "description": "🤖 The largest directory for AI-ready documentation and tools implementing the proposed llms.txt standard",
+      "stars": 939,
+      "language": "TypeScript",
+      "topics": [
+        "cursor",
+        "cursor-ai",
+        "directory",
+        "llms",
+        "llms-txt",
+        "llmstxt",
+        "nextjs",
+        "robots-txt",
+        "supabase",
+        "supabase-auth",
+        "taiwindcss"
+      ]
+    },
+    "thinkwee/AgentsMeetRL": {
+      "full_name": "thinkwee/AgentsMeetRL",
+      "url": "https://github.com/thinkwee/AgentsMeetRL",
+      "description": "Awesome List for Agentic RL",
+      "stars": 1925,
+      "language": "HTML",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-workflow",
+        "awesome-list",
+        "large-language-model",
+        "llm",
+        "llm-age",
+        "multiagent",
+        "reinforcement",
+        "rlhf",
+        "rlvr",
+        "tool-learning"
+      ]
+    },
+    "thinkwee/AwesomeOPD": {
+      "full_name": "thinkwee/AwesomeOPD",
+      "url": "https://github.com/thinkwee/AwesomeOPD",
+      "description": "Awesome List for On-Policy Distillation",
+      "stars": 892,
+      "language": "",
+      "topics": [
+        "awesome-list",
+        "distillation",
+        "large-language-model",
+        "on-policy-distillation"
+      ]
+    },
+    "thomas-yanxin/ColugoMum": {
+      "full_name": "thomas-yanxin/ColugoMum",
+      "url": "https://github.com/thomas-yanxin/ColugoMum",
+      "description": "🍰🍎ColugoMum: Intelligent Retail Settlement Platform can accurately locate and identify each commodity, and can return a complete shopping list and the actual total price of commodities that customers should pay.",
+      "stars": 292,
+      "language": "Python",
+      "topics": [
+        "deep-learning",
+        "django",
+        "image-recognition",
+        "image-retrieval-system",
+        "nano",
+        "paddleclas",
+        "paddlepaddle",
+        "pp-shitu",
+        "product-recognition",
+        "wxapp"
+      ]
+    },
+    "thomasklemm/awesome-stars": {
+      "full_name": "thomasklemm/awesome-stars",
+      "url": "https://github.com/thomasklemm/awesome-stars",
+      "description": "A curated list of my GitHub stars ⭐️",
+      "stars": 40,
+      "language": "",
+      "topics": [
+        "awesome-stars",
+        "starred"
+      ]
+    },
+    "tickernelz/sub2api": {
+      "full_name": "tickernelz/sub2api",
+      "url": "https://github.com/tickernelz/sub2api",
+      "description": "Fork of sub2api some improvements",
+      "stars": 12,
+      "language": "Go",
+      "topics": []
+    },
+    "tonyzedginidze/awesome-opensource-ai": {
+      "full_name": "tonyzedginidze/awesome-opensource-ai",
+      "url": "https://github.com/tonyzedginidze/awesome-opensource-ai",
+      "description": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.",
+      "stars": 5152,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-list",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "mlops",
+        "open-source",
+        "open-source-ai",
+        "rag"
+      ]
+    },
+    "townie/awesome-system-one": {
+      "full_name": "townie/awesome-system-one",
+      "url": "https://github.com/townie/awesome-system-one",
+      "description": "Curated list related to System One",
+      "stars": 5,
+      "language": "Python",
+      "topics": []
+    },
+    "tycloud97/awesome-stars": {
+      "full_name": "tycloud97/awesome-stars",
+      "url": "https://github.com/tycloud97/awesome-stars",
+      "description": "A curated list of my GitHub stars by stargazed",
+      "stars": 31,
+      "language": "",
+      "topics": []
+    },
+    "tykimos/ai-whatchelin": {
+      "full_name": "tykimos/ai-whatchelin",
+      "url": "https://github.com/tykimos/ai-whatchelin",
+      "description": "AI WhatChelin? — The Ultimate AI Tool Comparison Guide for Vibe Coders, Creators & Office Workers",
+      "stars": 65,
+      "language": "",
+      "topics": []
+    },
+    "uhub/awesome-agent": {
+      "full_name": "uhub/awesome-agent",
+      "url": "https://github.com/uhub/awesome-agent",
+      "description": "A curated list of awesome AI Agent frameworks, libraries and software.",
+      "stars": 9,
+      "language": "",
+      "topics": [
+        "agent",
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "curated-list",
+        "list",
+        "llm",
+        "resources"
+      ]
+    },
+    "uhub/awesome-llm": {
+      "full_name": "uhub/awesome-llm",
+      "url": "https://github.com/uhub/awesome-llm",
+      "description": "A curated list of awesome LLM frameworks, libraries and software.",
+      "stars": 884,
+      "language": "",
+      "topics": [
+        "ai",
+        "awesome",
+        "awesome-list",
+        "curated-list",
+        "large-language-models",
+        "list",
+        "llm",
+        "resources"
+      ]
+    },
+    "utensil/awesome-stars": {
+      "full_name": "utensil/awesome-stars",
+      "url": "https://github.com/utensil/awesome-stars",
+      "description": "A curated list of my GitHub stars!",
+      "stars": 34,
+      "language": "",
+      "topics": []
+    },
+    "vanshb03/Summer2027-Internships": {
+      "full_name": "vanshb03/Summer2027-Internships",
+      "url": "https://github.com/vanshb03/Summer2027-Internships",
+      "description": "Collection of Summer, Fall, Spring 2027 tech internships!",
+      "stars": 9255,
+      "language": "",
+      "topics": [
+        "fall-2025",
+        "fall-2026",
+        "github",
+        "internship",
+        "internships",
+        "job-search",
+        "job-search-tools",
+        "jobs",
+        "spring-2027",
+        "summer",
+        "summer-2027",
+        "university",
+        "winter-2026",
+        "winternship"
+      ]
+    },
+    "vergilshawn/Awesome-Humanoid-Robot-Learning": {
+      "full_name": "vergilshawn/Awesome-Humanoid-Robot-Learning",
+      "url": "https://github.com/vergilshawn/Awesome-Humanoid-Robot-Learning",
+      "description": "The goal is to efficiently discover highly relevant humanoid robot learning papers without manually browsing arXiv every day.",
+      "stars": 44,
+      "language": "Python",
+      "topics": []
+    },
+    "viktorbezdek/awesome-github-projects": {
+      "full_name": "viktorbezdek/awesome-github-projects",
+      "url": "https://github.com/viktorbezdek/awesome-github-projects",
+      "description": "Curated list of GitHub projects I starred over the years",
+      "stars": 848,
+      "language": "Python",
+      "topics": []
+    },
+    "vimalsri318/vimalsri318": {
+      "full_name": "vimalsri318/vimalsri318",
+      "url": "https://github.com/vimalsri318/vimalsri318",
+      "description": "Config files for my GitHub profile.",
+      "stars": 5,
+      "language": "",
+      "topics": [
+        "config",
+        "github-config"
+      ]
+    },
+    "vinta/awesome-python": {
+      "full_name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "stars": 342355,
+      "language": "Python",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ]
+    },
+    "vivianaranha/100-Days-of-AI-Development": {
+      "full_name": "vivianaranha/100-Days-of-AI-Development",
+      "url": "https://github.com/vivianaranha/100-Days-of-AI-Development",
+      "description": "100 Days of AI Development — 100 Production-Level Projects",
+      "stars": 5,
+      "language": "",
+      "topics": []
+    },
+    "viztor/dsh-opencode-patch": {
+      "full_name": "viztor/dsh-opencode-patch",
+      "url": "https://github.com/viztor/dsh-opencode-patch",
+      "description": "OpenCode on DeepSeek Harness — DSH plugin that keeps OpenCode Zen + Go free-tier models working: session affinity, gateway origin headers, and tool-schema fallback.",
+      "stars": 11,
+      "language": "TypeScript",
+      "topics": [
+        "cordis",
+        "deepseek-harness",
+        "dsh-plugin",
+        "llm",
+        "opencode",
+        "opencode-zen",
+        "session-affinity",
+        "typescript"
+      ]
+    },
+    "walidboulanouar/awesome-jev-use-cases": {
+      "full_name": "walidboulanouar/awesome-jev-use-cases",
+      "url": "https://github.com/walidboulanouar/awesome-jev-use-cases",
+      "description": "Awesome list of TypeSafe AI Jev use cases: 74 demos ranked by likes, 150+ GitHub repos, limits, cost and API examples. CC0",
+      "stars": 538,
+      "language": "",
+      "topics": [
+        "ai-guardrails",
+        "ai-router",
+        "awesome",
+        "awesome-list",
+        "classification",
+        "claude-code",
+        "decision-model",
+        "examples",
+        "jev",
+        "jev-model",
+        "llm",
+        "llm-as-a-judge",
+        "llm-router",
+        "mcp",
+        "routing",
+        "small-language-model",
+        "system-one",
+        "typesafe",
+        "typesafe-ai",
+        "use-cases"
+      ]
+    },
+    "wendashi/Cool-GenAI-Fashion-Papers": {
+      "full_name": "wendashi/Cool-GenAI-Fashion-Papers",
+      "url": "https://github.com/wendashi/Cool-GenAI-Fashion-Papers",
+      "description": "[ACM TIST 2025] GenAI in Fashion: Overview, also includes 🔥latest papers, ⚙️metrics, 👀workshops, 🚀companies & products, ...)",
+      "stars": 253,
+      "language": "",
+      "topics": [
+        "3d",
+        "awesome-lists",
+        "clothing",
+        "collection",
+        "cool",
+        "curated",
+        "curated-list",
+        "cvpr",
+        "eccv",
+        "fashion",
+        "fashion-tech",
+        "fashionai",
+        "garment",
+        "genai",
+        "iccv",
+        "image",
+        "multimedia",
+        "siggraph",
+        "video",
+        "virtual-try-on"
+      ]
+    },
+    "workopia/Singapore-Graduate-Internship-Jobs": {
+      "full_name": "workopia/Singapore-Graduate-Internship-Jobs",
+      "url": "https://github.com/workopia/Singapore-Graduate-Internship-Jobs",
+      "description": "Singapore graduate, trainee & internship jobs — updated daily by Workopia",
+      "stars": 61,
+      "language": "JavaScript",
+      "topics": [
+        "careers",
+        "entry-level",
+        "graduate-jobs",
+        "internships",
+        "job-search",
+        "jobs",
+        "new-grad",
+        "sg"
+      ]
+    },
+    "workopia/US-New-Grad-Internship-Jobs": {
+      "full_name": "workopia/US-New-Grad-Internship-Jobs",
+      "url": "https://github.com/workopia/US-New-Grad-Internship-Jobs",
+      "description": "US new grad, entry-level & internship jobs — updated daily by Workopia",
+      "stars": 298,
+      "language": "JavaScript",
+      "topics": [
+        "careers",
+        "entry-level",
+        "graduate-jobs",
+        "internships",
+        "job-search",
+        "jobs",
+        "new-grad"
+      ]
+    },
+    "xianshang33/llm-paper-daily": {
+      "full_name": "xianshang33/llm-paper-daily",
+      "url": "https://github.com/xianshang33/llm-paper-daily",
+      "description": "Daily updated LLM papers.        每日更新 LLM 相关的论文，欢迎订阅 👏   喜欢的话动动你的小手 🌟 一个",
+      "stars": 1348,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "chatgpt",
+        "large-language-models",
+        "llm",
+        "rag"
+      ]
+    },
+    "xinpengdr/awesome-ai-ecommerce-tools": {
+      "full_name": "xinpengdr/awesome-ai-ecommerce-tools",
+      "url": "https://github.com/xinpengdr/awesome-ai-ecommerce-tools",
+      "description": "A curated awesome list of AI tools, platforms, and resources for cross-border e-commerce — covering SEO/GEO, ad copy, email/CRM, agentic commerce, fulfillment, and marketplace tools.",
+      "stars": 5,
+      "language": "",
+      "topics": [
+        "agentic-commerce",
+        "ai",
+        "ai-search",
+        "awesome",
+        "awesome-list",
+        "cross-border-ecommerce",
+        "dtc",
+        "ecommerce",
+        "geo",
+        "seo"
+      ]
+    },
+    "xraysight/hermes-memory-ui": {
+      "full_name": "xraysight/hermes-memory-ui",
+      "url": "https://github.com/xraysight/hermes-memory-ui",
+      "description": "Read-only Dashboard and Desktop plugin for inspecting Hermes Agent memory.",
+      "stars": 85,
+      "language": "Python",
+      "topics": [
+        "byterover",
+        "hermes",
+        "hermes-agent",
+        "hermes-dashboard",
+        "hermes-desktop",
+        "hermes-plugin",
+        "hindsight",
+        "holographic",
+        "honcho",
+        "mem0",
+        "memory",
+        "mnemosyne"
+      ]
+    },
+    "yepher/world_of_protocols": {
+      "full_name": "yepher/world_of_protocols",
+      "url": "https://github.com/yepher/world_of_protocols",
+      "description": "",
+      "stars": 10,
+      "language": "Python",
+      "topics": []
+    },
+    "yibie/awesome-autoresearch": {
+      "full_name": "yibie/awesome-autoresearch",
+      "url": "https://github.com/yibie/awesome-autoresearch",
+      "description": "awesome autoresearch list",
+      "stars": 798,
+      "language": "Python",
+      "topics": []
+    },
+    "yifeizhangcs/awesome-agentic-commerce": {
+      "full_name": "yifeizhangcs/awesome-agentic-commerce",
+      "url": "https://github.com/yifeizhangcs/awesome-agentic-commerce",
+      "description": "",
+      "stars": 19,
+      "language": "",
+      "topics": []
+    },
+    "yoshioterada/Ignite-2026-Report": {
+      "full_name": "yoshioterada/Ignite-2026-Report",
+      "url": "https://github.com/yoshioterada/Ignite-2026-Report",
+      "description": "This is the report articles of Microsoft Ignite 2026. This is created by Microsoft AI.",
+      "stars": 26,
+      "language": "HTML",
+      "topics": []
+    },
+    "yzfly/awesome-dsh-skills": {
+      "full_name": "yzfly/awesome-dsh-skills",
+      "url": "https://github.com/yzfly/awesome-dsh-skills",
+      "description": "Awesome DeepSeek Harness (DSH) Skills - auto-discovered, verified & categorized · DSH 技能自动发现与实测榜单，每日更新 ",
+      "stars": 45,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "awesome",
+        "awesome-list",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "skills"
+      ]
+    },
+    "zapplyjobs/Canada-Jobs-2027": {
+      "full_name": "zapplyjobs/Canada-Jobs-2027",
+      "url": "https://github.com/zapplyjobs/Canada-Jobs-2027",
+      "description": "Entry-level, new-grad, and early-career jobs across Canada, sourced live and updated every 10 minutes.",
+      "stars": 11,
+      "language": "",
+      "topics": [
+        "2027",
+        "applications",
+        "canada",
+        "canada-jobs",
+        "canadian",
+        "canadian-tech-jobs",
+        "college",
+        "early-career",
+        "entry-level",
+        "hiring",
+        "internship",
+        "job-search",
+        "jobboard",
+        "jobs",
+        "junior",
+        "new-grad",
+        "newgrad",
+        "remote-job",
+        "tech",
+        "university"
+      ]
+    },
+    "zapplyjobs/awesome-ml-internships-2027": {
+      "full_name": "zapplyjobs/awesome-ml-internships-2027",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "description": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline.",
+      "stars": 479,
+      "language": "",
+      "topics": [
+        "ai-internships",
+        "awesome-list",
+        "awesome-resources",
+        "data-science",
+        "data-science-internships",
+        "internships",
+        "machine-learning",
+        "machine-learning-internships"
+      ]
+    },
+    "zengzzzzz/golang-trending-archive": {
+      "full_name": "zengzzzzz/golang-trending-archive",
+      "url": "https://github.com/zengzzzzz/golang-trending-archive",
+      "description": "track golang trending in github",
+      "stars": 26,
+      "language": "Python",
+      "topics": []
+    },
+    "zetic-ai/awesome-on-device-ai-apps": {
+      "full_name": "zetic-ai/awesome-on-device-ai-apps",
+      "url": "https://github.com/zetic-ai/awesome-on-device-ai-apps",
+      "description": "Open-source production-ready mobile server-less AI apps. Clone, customize, and ship on Android & iOS with MLange.",
+      "stars": 54,
+      "language": "Swift",
+      "topics": [
+        "edge-ai",
+        "edge-computing",
+        "edge-tts",
+        "npu",
+        "npu-acceleration",
+        "on-device-ai",
+        "on-device-inference",
+        "on-device-llm",
+        "on-device-ml",
+        "vibe-coding",
+        "vibecoding"
+      ]
+    },
+    "zhuyansen/awesome-codex-skills": {
+      "full_name": "zhuyansen/awesome-codex-skills",
+      "url": "https://github.com/zhuyansen/awesome-codex-skills",
+      "description": "Open-source skills, plugins and workflows made for OpenAI Codex. 213 repos in six kinds, each read and security-graded. EN + 中文.",
+      "stars": 12,
+      "language": "",
+      "topics": [
+        "agent-skills",
+        "awesome",
+        "awesome-list",
+        "codex",
+        "codex-skills",
+        "openai-codex"
+      ]
+    }
+  }
+}
